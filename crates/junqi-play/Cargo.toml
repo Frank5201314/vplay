@@ -1,0 +1,17 @@
+[package]
+name = "junqi-play"
+version = "0.2.3"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+junqi-core.workspace = true
+junqi-sim.workspace = true
+junqi-info.workspace = true
+junqi-engine.workspace = true
+junqi-replay.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+rand.workspace = true
+serde.workspace = true
+
+rand_chacha.workspace = true

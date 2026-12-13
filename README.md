@@ -4,7 +4,7 @@
 
 Rust 引擎加 WebView2 桌面窗口，本地复盘和分析可以离线使用。到 [Releases](../../releases) 下载 `VPlay-0.2.3-windows.zip`。
 
-> 个人项目，已停止开发，不再更新。本仓库只提供 0.2.3 的程序包，不含源码。
+> 个人项目，已停止开发，不再更新。程序包在 Releases，源码在本仓库，采用 MIT 许可证，欢迎在此基础上继续。
 
 ## 关于这个项目
 
@@ -34,6 +34,17 @@ Rust 引擎加 WebView2 桌面窗口，本地复盘和分析可以离线使用�
 - **联机与跟随**：局域网内的明牌联机房间；跟随公开的 V-Play JSON 棋谱直链。
 
 详细操作见压缩包内的《玩家指南.md》《使用说明.txt》和《快速开始-导入与四暗.txt》。
+
+## 源码
+
+源码在本仓库，采用 [MIT 许可证](LICENSE)，欢迎在此基础上继续。代码由 AI 辅助完成，作者本人不编程，也没有逐行审读过。
+
+- **构建程序**：安装 Rust stable 后，在仓库根目录运行 `cargo build --release --locked -p junqi-play`。
+- **打包 Windows 便携版**：`tools/package_vplay_board_v3.ps1 -OutputZip <ZIP 路径>`，需要 Windows 和系统自带的 .NET Framework。
+- **界面测试**：`node vplay/tests/<名称>.test.cjs`，共 5 个脚本。
+- **规则与设计**：`RULES.md`、`SPEC.md`；未确定的规则问题在 `QUESTIONS.md`，给 AI 的工程约定在 `AGENTS.md`，原开发说明在 `docs/DEVELOPMENT.md`。
+
+仓库没有包含 4 个对局记录文件（`materials/jgs-v2/` 下的 `replay1`–`replay3.jgs` 和 `tests/fixtures/sample_layout_only.jgs`），因为里面有玩家昵称。测试代码在编译时会读取它们，所以没有这些文件时 `cargo test` 和 `cargo clippy --all-targets` 跑不起来，自动检查配置也因此没有包含。只构建程序不受影响。需要原文件可以提 Issue 联系作者。
 
 ## 说明
 

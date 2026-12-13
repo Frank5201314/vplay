@@ -1,0 +1,462 @@
+{
+  "disable": [
+    {
+      "side": "T",
+      "xy": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "ids": [
+        0,
+        5
+      ],
+      "original_source": "sample_endpoint_compatible",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "T",
+      "xy": [
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "ids": [
+        4,
+        9
+      ],
+      "original_source": "report_only",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "B",
+      "xy": [
+        [
+          6,
+          16
+        ],
+        [
+          6,
+          15
+        ]
+      ],
+      "ids": [
+        140,
+        135
+      ],
+      "original_source": "sample_endpoint_compatible",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "B",
+      "xy": [
+        [
+          10,
+          16
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "ids": [
+        144,
+        139
+      ],
+      "original_source": "report_only",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "L",
+      "xy": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ids": [
+        30,
+        31
+      ],
+      "original_source": "sample_endpoint_compatible",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "L",
+      "xy": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "ids": [
+        98,
+        99
+      ],
+      "original_source": "report_only",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "R",
+      "xy": [
+        [
+          16,
+          6
+        ],
+        [
+          15,
+          6
+        ]
+      ],
+      "ids": [
+        46,
+        45
+      ],
+      "original_source": "sample_endpoint_compatible",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "R",
+      "xy": [
+        [
+          16,
+          10
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "ids": [
+        114,
+        113
+      ],
+      "original_source": "report_only",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    }
+  ],
+  "add": [
+    {
+      "side": "T",
+      "xy": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "ids": [
+        5,
+        6
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "T",
+      "xy": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "ids": [
+        6,
+        7
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "T",
+      "xy": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "ids": [
+        7,
+        8
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "T",
+      "xy": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "ids": [
+        8,
+        9
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "B",
+      "xy": [
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          15
+        ]
+      ],
+      "ids": [
+        135,
+        136
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "B",
+      "xy": [
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "ids": [
+        136,
+        137
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "B",
+      "xy": [
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "ids": [
+        137,
+        138
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "B",
+      "xy": [
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "ids": [
+        138,
+        139
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "L",
+      "xy": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "ids": [
+        31,
+        48
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "L",
+      "xy": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "ids": [
+        48,
+        65
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "L",
+      "xy": [
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "ids": [
+        65,
+        82
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "L",
+      "xy": [
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "ids": [
+        82,
+        99
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "R",
+      "xy": [
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          7
+        ]
+      ],
+      "ids": [
+        45,
+        62
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "R",
+      "xy": [
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          8
+        ]
+      ],
+      "ids": [
+        62,
+        79
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "R",
+      "xy": [
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "ids": [
+        79,
+        96
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    },
+    {
+      "side": "R",
+      "xy": [
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "ids": [
+        96,
+        113
+      ],
+      "original_source": "existing_road_adjacency; not rail in report",
+      "reason": "target reference image rear closure; pending Q59 ruling"
+    }
+  ]
+}

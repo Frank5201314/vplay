@@ -1,0 +1,20 @@
+[workspace]
+members = ["crates/junqi-core", "crates/junqi-info", "crates/junqi-engine", "crates/junqi-replay", "crates/junqi-cli", "crates/junqi-sim", "crates/junqi-play"]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+encoding_rs = "0.8"
+rand = "0.8"
+rand_chacha = "0.3"
+junqi-core = { path = "crates/junqi-core" }
+junqi-replay = { path = "crates/junqi-replay" }
+junqi-info = { path = "crates/junqi-info" }
+junqi-sim = { path = "crates/junqi-sim" }
+junqi-engine = { path = "crates/junqi-engine" }

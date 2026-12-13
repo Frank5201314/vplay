@@ -1,0 +1,7 @@
+{
+  "version": "0.1.1",
+  "board_review_status": "ready_for_player_review",
+  "user_acceptance": "pending",
+  "blocking_question": null,
+  "rear_rail_approval": "explicit_user_approval_Q59"
+}

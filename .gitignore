@@ -1,0 +1,6 @@
+/target/
+/work/
+/outputs/
+*.pdb
+__pycache__/
+*.py[cod]

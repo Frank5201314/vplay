@@ -1,0 +1,14 @@
+{
+  "format": "junqi-vplay-opening",
+  "template_version": 1,
+  "board_version": 3,
+  "source_seat": 0,
+  "slots": [
+    "军长", "师长", "师长", "旅长", "旅长",
+    "工兵", null, "工兵", null, "工兵",
+    "团长", "团长", null, "营长", "营长",
+    "连长", null, "连长", null, "连长",
+    "地雷", "排长", "地雷", "排长", "地雷",
+    "炸弹", "军旗", "排长", "司令", "炸弹"
+  ]
+}

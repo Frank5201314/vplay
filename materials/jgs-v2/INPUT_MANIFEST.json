@@ -1,0 +1,67 @@
+{
+  "source_archive": "jgs材料总包.zip",
+  "archive_bytes": 21077,
+  "archive_sha256": "200a2c1d5f2ebf54e6af9271d5d1ad18922da5f3aa49f62d7b782666c01b013f",
+  "zip_entries": 10,
+  "original_regular_files": 9,
+  "note": "Original files remain byte-identical; AUTHORITATIVE_INPUTS.md and this manifest are derived project records.",
+  "files": [
+    {
+      "name": "analyze_jgs.py",
+      "bytes": 4004,
+      "sha256": "5dbefcbe42c42175dca59d6725903c8d3fc17bf559ec722b787d08d0ce278934"
+    },
+    {
+      "name": "jgs走子格式分析报告.md",
+      "bytes": 5573,
+      "sha256": "2971de26fe782cb1165e26c770cb7b6b19f391036cb5014f0cd79f4b6b1270be"
+    },
+    {
+      "name": "jgs走子格式分析报告v2.md",
+      "bytes": 4502,
+      "sha256": "1bb65a65371ba442cbc71530ef54f4f247f4d4bbc1b78df6ea1d9ed5173b7e99"
+    },
+    {
+      "name": "replay1.jgs",
+      "bytes": 1220,
+      "sha256": "994485684d6a38c2f9ba32c7e7f4ab890ae565f715633587edef0a942a6e0104",
+      "size_field_u16le_0x12": 1196,
+      "size_check_passed": true,
+      "move_records": 73,
+      "system_records": 7
+    },
+    {
+      "name": "replay2.jgs",
+      "bytes": 1260,
+      "sha256": "b8e0d77235ad9ad0f4f91f146ac8f61f212fc7b9f0fcca80ada64705f9c4fd03",
+      "size_field_u16le_0x12": 1236,
+      "size_check_passed": true,
+      "move_records": 80,
+      "system_records": 4
+    },
+    {
+      "name": "replay3.jgs",
+      "bytes": 4140,
+      "sha256": "7d022606eb6b30a6a49ae60e6ba0f442fb1d0fe884a5f2655132e4ac515daef7",
+      "size_field_u16le_0x12": 4116,
+      "size_check_passed": true,
+      "move_records": 365,
+      "system_records": 7
+    },
+    {
+      "name": "solve_jgs3.py",
+      "bytes": 7604,
+      "sha256": "32bd9d15246d4d651639a46339d0944a96d7e606f99fde2a383b0bae9f1950d9"
+    },
+    {
+      "name": "solve_jgs4.py",
+      "bytes": 9566,
+      "sha256": "88df1b4825f7b84e1d91fc4f18b4e4855b078e0299486bd1b9d1c0a0b1a7f532"
+    },
+    {
+      "name": "verify_jgs_moves.py",
+      "bytes": 5407,
+      "sha256": "0d462f871e7b59e01fbde09b32bbd8a978d00cd70a05eb48d5616a1c3ad602b7"
+    }
+  ]
+}

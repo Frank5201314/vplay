@@ -1,0 +1,3033 @@
+{
+  "baseline": "ff94b181cbb8eb7723a64114307354fcfede26ff",
+  "target_images": [
+    {
+      "file": "qq_board_target.png",
+      "absolute_path": "C:\\Users\\admin\\Documents\\Codex\\2026-11-07\\codex-task-md-junqi-pack-zip\\references\\board-visual\\qq_board_target.png",
+      "bytes": 899251,
+      "sha256": "546e9392a3c53d4195a4f665d7f77cfae758864671efb6d12d71a0f0196cc37c",
+      "size": [
+        1503,
+        1093
+      ]
+    },
+    {
+      "file": "vplay_0_1_user_rejected.png",
+      "absolute_path": "C:\\Users\\admin\\Documents\\Codex\\2026-11-07\\codex-task-md-junqi-pack-zip\\references\\board-visual\\vplay_0_1_user_rejected.png",
+      "bytes": 1800879,
+      "sha256": "e3f667ae4470edbaa29f9feda6c2964abc91db29fe81713cf264cd9a3eee638b",
+      "size": [
+        2048,
+        576
+      ]
+    }
+  ],
+  "counts": {
+    "internal": 145,
+    "reference_correspondence_candidates": 129,
+    "unmapped": 16
+  },
+  "manual_annotation_caveat": "原图肉眼对照的像素近似锚点；不是棋子身份/JGS映射/铁路连通规则裁定",
+  "nodes": [
+    {
+      "id": 0,
+      "source_xy": [
+        6,
+        0
+      ],
+      "reference_pixel_approx": [
+        627,
+        78
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 1,
+      "source_xy": [
+        7,
+        0
+      ],
+      "reference_pixel_approx": [
+        689,
+        78
+      ],
+      "reference_region": "top",
+      "source_kind": "headquarters",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 2,
+      "source_xy": [
+        8,
+        0
+      ],
+      "reference_pixel_approx": [
+        750,
+        78
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 3,
+      "source_xy": [
+        9,
+        0
+      ],
+      "reference_pixel_approx": [
+        811,
+        78
+      ],
+      "reference_region": "top",
+      "source_kind": "headquarters",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 4,
+      "source_xy": [
+        10,
+        0
+      ],
+      "reference_pixel_approx": [
+        873,
+        78
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 5,
+      "source_xy": [
+        6,
+        1
+      ],
+      "reference_pixel_approx": [
+        627,
+        139
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 6,
+      "source_xy": [
+        7,
+        1
+      ],
+      "reference_pixel_approx": [
+        689,
+        139
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 7,
+      "source_xy": [
+        8,
+        1
+      ],
+      "reference_pixel_approx": [
+        750,
+        139
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 8,
+      "source_xy": [
+        9,
+        1
+      ],
+      "reference_pixel_approx": [
+        811,
+        139
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 9,
+      "source_xy": [
+        10,
+        1
+      ],
+      "reference_pixel_approx": [
+        873,
+        139
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 10,
+      "source_xy": [
+        6,
+        2
+      ],
+      "reference_pixel_approx": [
+        627,
+        196
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 11,
+      "source_xy": [
+        7,
+        2
+      ],
+      "reference_pixel_approx": [
+        689,
+        196
+      ],
+      "reference_region": "top",
+      "source_kind": "camp",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 12,
+      "source_xy": [
+        8,
+        2
+      ],
+      "reference_pixel_approx": [
+        750,
+        196
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 13,
+      "source_xy": [
+        9,
+        2
+      ],
+      "reference_pixel_approx": [
+        811,
+        196
+      ],
+      "reference_region": "top",
+      "source_kind": "camp",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 14,
+      "source_xy": [
+        10,
+        2
+      ],
+      "reference_pixel_approx": [
+        873,
+        196
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 15,
+      "source_xy": [
+        6,
+        3
+      ],
+      "reference_pixel_approx": [
+        627,
+        258
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 16,
+      "source_xy": [
+        7,
+        3
+      ],
+      "reference_pixel_approx": [
+        689,
+        258
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 17,
+      "source_xy": [
+        8,
+        3
+      ],
+      "reference_pixel_approx": [
+        750,
+        258
+      ],
+      "reference_region": "top",
+      "source_kind": "camp",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 18,
+      "source_xy": [
+        9,
+        3
+      ],
+      "reference_pixel_approx": [
+        811,
+        258
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 19,
+      "source_xy": [
+        10,
+        3
+      ],
+      "reference_pixel_approx": [
+        873,
+        258
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 20,
+      "source_xy": [
+        6,
+        4
+      ],
+      "reference_pixel_approx": [
+        627,
+        319
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 21,
+      "source_xy": [
+        7,
+        4
+      ],
+      "reference_pixel_approx": [
+        689,
+        319
+      ],
+      "reference_region": "top",
+      "source_kind": "camp",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 22,
+      "source_xy": [
+        8,
+        4
+      ],
+      "reference_pixel_approx": [
+        750,
+        319
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 23,
+      "source_xy": [
+        9,
+        4
+      ],
+      "reference_pixel_approx": [
+        811,
+        319
+      ],
+      "reference_region": "top",
+      "source_kind": "camp",
+      "source_seat": 1,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 24,
+      "source_xy": [
+        10,
+        4
+      ],
+      "reference_pixel_approx": [
+        873,
+        319
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 25,
+      "source_xy": [
+        6,
+        5
+      ],
+      "reference_pixel_approx": [
+        627,
+        380
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 26,
+      "source_xy": [
+        7,
+        5
+      ],
+      "reference_pixel_approx": [
+        689,
+        380
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 27,
+      "source_xy": [
+        8,
+        5
+      ],
+      "reference_pixel_approx": [
+        750,
+        380
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 3,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 28,
+      "source_xy": [
+        9,
+        5
+      ],
+      "reference_pixel_approx": [
+        811,
+        380
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 29,
+      "source_xy": [
+        10,
+        5
+      ],
+      "reference_pixel_approx": [
+        873,
+        380
+      ],
+      "reference_region": "top",
+      "source_kind": "station",
+      "source_seat": 1,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 30,
+      "source_xy": [
+        0,
+        6
+      ],
+      "reference_pixel_approx": [
+        267,
+        437
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 31,
+      "source_xy": [
+        1,
+        6
+      ],
+      "reference_pixel_approx": [
+        329,
+        437
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 32,
+      "source_xy": [
+        2,
+        6
+      ],
+      "reference_pixel_approx": [
+        390,
+        437
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 33,
+      "source_xy": [
+        3,
+        6
+      ],
+      "reference_pixel_approx": [
+        451,
+        437
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 34,
+      "source_xy": [
+        4,
+        6
+      ],
+      "reference_pixel_approx": [
+        512,
+        437
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 35,
+      "source_xy": [
+        5,
+        6
+      ],
+      "reference_pixel_approx": [
+        573,
+        437
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 36,
+      "source_xy": [
+        6,
+        6
+      ],
+      "reference_pixel_approx": [
+        627,
+        437
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 37,
+      "source_xy": [
+        7,
+        6
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 38,
+      "source_xy": [
+        8,
+        6
+      ],
+      "reference_pixel_approx": [
+        750,
+        437
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 39,
+      "source_xy": [
+        9,
+        6
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 40,
+      "source_xy": [
+        10,
+        6
+      ],
+      "reference_pixel_approx": [
+        873,
+        437
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 41,
+      "source_xy": [
+        11,
+        6
+      ],
+      "reference_pixel_approx": [
+        934,
+        437
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 42,
+      "source_xy": [
+        12,
+        6
+      ],
+      "reference_pixel_approx": [
+        995,
+        437
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 43,
+      "source_xy": [
+        13,
+        6
+      ],
+      "reference_pixel_approx": [
+        1056,
+        437
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 44,
+      "source_xy": [
+        14,
+        6
+      ],
+      "reference_pixel_approx": [
+        1116,
+        437
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 45,
+      "source_xy": [
+        15,
+        6
+      ],
+      "reference_pixel_approx": [
+        1177,
+        437
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 46,
+      "source_xy": [
+        16,
+        6
+      ],
+      "reference_pixel_approx": [
+        1238,
+        437
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 47,
+      "source_xy": [
+        0,
+        7
+      ],
+      "reference_pixel_approx": [
+        267,
+        498
+      ],
+      "reference_region": "left",
+      "source_kind": "headquarters",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 48,
+      "source_xy": [
+        1,
+        7
+      ],
+      "reference_pixel_approx": [
+        329,
+        498
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 49,
+      "source_xy": [
+        2,
+        7
+      ],
+      "reference_pixel_approx": [
+        390,
+        498
+      ],
+      "reference_region": "left",
+      "source_kind": "camp",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 50,
+      "source_xy": [
+        3,
+        7
+      ],
+      "reference_pixel_approx": [
+        451,
+        498
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 51,
+      "source_xy": [
+        4,
+        7
+      ],
+      "reference_pixel_approx": [
+        512,
+        498
+      ],
+      "reference_region": "left",
+      "source_kind": "camp",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 52,
+      "source_xy": [
+        5,
+        7
+      ],
+      "reference_pixel_approx": [
+        573,
+        498
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 53,
+      "source_xy": [
+        6,
+        7
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 54,
+      "source_xy": [
+        7,
+        7
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "unexplained_road_only_node",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 55,
+      "source_xy": [
+        8,
+        7
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 56,
+      "source_xy": [
+        9,
+        7
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "unexplained_road_only_node",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 57,
+      "source_xy": [
+        10,
+        7
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 58,
+      "source_xy": [
+        11,
+        7
+      ],
+      "reference_pixel_approx": [
+        934,
+        498
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 59,
+      "source_xy": [
+        12,
+        7
+      ],
+      "reference_pixel_approx": [
+        995,
+        498
+      ],
+      "reference_region": "right",
+      "source_kind": "camp",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 60,
+      "source_xy": [
+        13,
+        7
+      ],
+      "reference_pixel_approx": [
+        1056,
+        498
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 61,
+      "source_xy": [
+        14,
+        7
+      ],
+      "reference_pixel_approx": [
+        1116,
+        498
+      ],
+      "reference_region": "right",
+      "source_kind": "camp",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 62,
+      "source_xy": [
+        15,
+        7
+      ],
+      "reference_pixel_approx": [
+        1177,
+        498
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 63,
+      "source_xy": [
+        16,
+        7
+      ],
+      "reference_pixel_approx": [
+        1238,
+        498
+      ],
+      "reference_region": "right",
+      "source_kind": "headquarters",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 64,
+      "source_xy": [
+        0,
+        8
+      ],
+      "reference_pixel_approx": [
+        267,
+        558
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 65,
+      "source_xy": [
+        1,
+        8
+      ],
+      "reference_pixel_approx": [
+        329,
+        558
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 66,
+      "source_xy": [
+        2,
+        8
+      ],
+      "reference_pixel_approx": [
+        390,
+        558
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 67,
+      "source_xy": [
+        3,
+        8
+      ],
+      "reference_pixel_approx": [
+        451,
+        558
+      ],
+      "reference_region": "left",
+      "source_kind": "camp",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 68,
+      "source_xy": [
+        4,
+        8
+      ],
+      "reference_pixel_approx": [
+        512,
+        558
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 69,
+      "source_xy": [
+        5,
+        8
+      ],
+      "reference_pixel_approx": [
+        573,
+        558
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 3,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 70,
+      "source_xy": [
+        6,
+        8
+      ],
+      "reference_pixel_approx": [
+        627,
+        558
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 71,
+      "source_xy": [
+        7,
+        8
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 72,
+      "source_xy": [
+        8,
+        8
+      ],
+      "reference_pixel_approx": [
+        750,
+        558
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 73,
+      "source_xy": [
+        9,
+        8
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 74,
+      "source_xy": [
+        10,
+        8
+      ],
+      "reference_pixel_approx": [
+        873,
+        558
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 75,
+      "source_xy": [
+        11,
+        8
+      ],
+      "reference_pixel_approx": [
+        934,
+        558
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 3,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 76,
+      "source_xy": [
+        12,
+        8
+      ],
+      "reference_pixel_approx": [
+        995,
+        558
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 77,
+      "source_xy": [
+        13,
+        8
+      ],
+      "reference_pixel_approx": [
+        1056,
+        558
+      ],
+      "reference_region": "right",
+      "source_kind": "camp",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 78,
+      "source_xy": [
+        14,
+        8
+      ],
+      "reference_pixel_approx": [
+        1116,
+        558
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 79,
+      "source_xy": [
+        15,
+        8
+      ],
+      "reference_pixel_approx": [
+        1177,
+        558
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 80,
+      "source_xy": [
+        16,
+        8
+      ],
+      "reference_pixel_approx": [
+        1238,
+        558
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 81,
+      "source_xy": [
+        0,
+        9
+      ],
+      "reference_pixel_approx": [
+        267,
+        619
+      ],
+      "reference_region": "left",
+      "source_kind": "headquarters",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 82,
+      "source_xy": [
+        1,
+        9
+      ],
+      "reference_pixel_approx": [
+        329,
+        619
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 83,
+      "source_xy": [
+        2,
+        9
+      ],
+      "reference_pixel_approx": [
+        390,
+        619
+      ],
+      "reference_region": "left",
+      "source_kind": "camp",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 84,
+      "source_xy": [
+        3,
+        9
+      ],
+      "reference_pixel_approx": [
+        451,
+        619
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 85,
+      "source_xy": [
+        4,
+        9
+      ],
+      "reference_pixel_approx": [
+        512,
+        619
+      ],
+      "reference_region": "left",
+      "source_kind": "camp",
+      "source_seat": 2,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 86,
+      "source_xy": [
+        5,
+        9
+      ],
+      "reference_pixel_approx": [
+        573,
+        619
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 87,
+      "source_xy": [
+        6,
+        9
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 88,
+      "source_xy": [
+        7,
+        9
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "unexplained_road_only_node",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 89,
+      "source_xy": [
+        8,
+        9
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 90,
+      "source_xy": [
+        9,
+        9
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "unexplained_road_only_node",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 91,
+      "source_xy": [
+        10,
+        9
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 92,
+      "source_xy": [
+        11,
+        9
+      ],
+      "reference_pixel_approx": [
+        934,
+        619
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 93,
+      "source_xy": [
+        12,
+        9
+      ],
+      "reference_pixel_approx": [
+        995,
+        619
+      ],
+      "reference_region": "right",
+      "source_kind": "camp",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 94,
+      "source_xy": [
+        13,
+        9
+      ],
+      "reference_pixel_approx": [
+        1056,
+        619
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 95,
+      "source_xy": [
+        14,
+        9
+      ],
+      "reference_pixel_approx": [
+        1116,
+        619
+      ],
+      "reference_region": "right",
+      "source_kind": "camp",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 96,
+      "source_xy": [
+        15,
+        9
+      ],
+      "reference_pixel_approx": [
+        1177,
+        619
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 97,
+      "source_xy": [
+        16,
+        9
+      ],
+      "reference_pixel_approx": [
+        1238,
+        619
+      ],
+      "reference_region": "right",
+      "source_kind": "headquarters",
+      "source_seat": 0,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 98,
+      "source_xy": [
+        0,
+        10
+      ],
+      "reference_pixel_approx": [
+        267,
+        679
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 99,
+      "source_xy": [
+        1,
+        10
+      ],
+      "reference_pixel_approx": [
+        329,
+        679
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 100,
+      "source_xy": [
+        2,
+        10
+      ],
+      "reference_pixel_approx": [
+        390,
+        679
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 101,
+      "source_xy": [
+        3,
+        10
+      ],
+      "reference_pixel_approx": [
+        451,
+        679
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 102,
+      "source_xy": [
+        4,
+        10
+      ],
+      "reference_pixel_approx": [
+        512,
+        679
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 103,
+      "source_xy": [
+        5,
+        10
+      ],
+      "reference_pixel_approx": [
+        573,
+        679
+      ],
+      "reference_region": "left",
+      "source_kind": "station",
+      "source_seat": 2,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 104,
+      "source_xy": [
+        6,
+        10
+      ],
+      "reference_pixel_approx": [
+        627,
+        679
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 105,
+      "source_xy": [
+        7,
+        10
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 106,
+      "source_xy": [
+        8,
+        10
+      ],
+      "reference_pixel_approx": [
+        750,
+        679
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 107,
+      "source_xy": [
+        9,
+        10
+      ],
+      "reference_pixel_approx": null,
+      "reference_region": "unresolved_extra",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": null,
+      "extra_node_candidate_role": "rail_path_support_candidate",
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 108,
+      "source_xy": [
+        10,
+        10
+      ],
+      "reference_pixel_approx": [
+        873,
+        679
+      ],
+      "reference_region": "center",
+      "source_kind": "station",
+      "source_seat": null,
+      "rail_degree": 4,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 109,
+      "source_xy": [
+        11,
+        10
+      ],
+      "reference_pixel_approx": [
+        934,
+        679
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 110,
+      "source_xy": [
+        12,
+        10
+      ],
+      "reference_pixel_approx": [
+        995,
+        679
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 111,
+      "source_xy": [
+        13,
+        10
+      ],
+      "reference_pixel_approx": [
+        1056,
+        679
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 112,
+      "source_xy": [
+        14,
+        10
+      ],
+      "reference_pixel_approx": [
+        1116,
+        679
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 113,
+      "source_xy": [
+        15,
+        10
+      ],
+      "reference_pixel_approx": [
+        1177,
+        679
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 114,
+      "source_xy": [
+        16,
+        10
+      ],
+      "reference_pixel_approx": [
+        1238,
+        679
+      ],
+      "reference_region": "right",
+      "source_kind": "station",
+      "source_seat": 0,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 115,
+      "source_xy": [
+        6,
+        11
+      ],
+      "reference_pixel_approx": [
+        627,
+        740
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 116,
+      "source_xy": [
+        7,
+        11
+      ],
+      "reference_pixel_approx": [
+        689,
+        740
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 117,
+      "source_xy": [
+        8,
+        11
+      ],
+      "reference_pixel_approx": [
+        750,
+        740
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 3,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 118,
+      "source_xy": [
+        9,
+        11
+      ],
+      "reference_pixel_approx": [
+        811,
+        740
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 3,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 119,
+      "source_xy": [
+        10,
+        11
+      ],
+      "reference_pixel_approx": [
+        873,
+        740
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 4,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 120,
+      "source_xy": [
+        6,
+        12
+      ],
+      "reference_pixel_approx": [
+        627,
+        800
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 121,
+      "source_xy": [
+        7,
+        12
+      ],
+      "reference_pixel_approx": [
+        689,
+        800
+      ],
+      "reference_region": "bottom",
+      "source_kind": "camp",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 122,
+      "source_xy": [
+        8,
+        12
+      ],
+      "reference_pixel_approx": [
+        750,
+        800
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 123,
+      "source_xy": [
+        9,
+        12
+      ],
+      "reference_pixel_approx": [
+        811,
+        800
+      ],
+      "reference_region": "bottom",
+      "source_kind": "camp",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 124,
+      "source_xy": [
+        10,
+        12
+      ],
+      "reference_pixel_approx": [
+        873,
+        800
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 125,
+      "source_xy": [
+        6,
+        13
+      ],
+      "reference_pixel_approx": [
+        627,
+        861
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 126,
+      "source_xy": [
+        7,
+        13
+      ],
+      "reference_pixel_approx": [
+        689,
+        861
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 127,
+      "source_xy": [
+        8,
+        13
+      ],
+      "reference_pixel_approx": [
+        750,
+        861
+      ],
+      "reference_region": "bottom",
+      "source_kind": "camp",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 128,
+      "source_xy": [
+        9,
+        13
+      ],
+      "reference_pixel_approx": [
+        811,
+        861
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 129,
+      "source_xy": [
+        10,
+        13
+      ],
+      "reference_pixel_approx": [
+        873,
+        861
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 5,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 130,
+      "source_xy": [
+        6,
+        14
+      ],
+      "reference_pixel_approx": [
+        627,
+        923
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 131,
+      "source_xy": [
+        7,
+        14
+      ],
+      "reference_pixel_approx": [
+        689,
+        923
+      ],
+      "reference_region": "bottom",
+      "source_kind": "camp",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 132,
+      "source_xy": [
+        8,
+        14
+      ],
+      "reference_pixel_approx": [
+        750,
+        923
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 133,
+      "source_xy": [
+        9,
+        14
+      ],
+      "reference_pixel_approx": [
+        811,
+        923
+      ],
+      "reference_region": "bottom",
+      "source_kind": "camp",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 8,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 134,
+      "source_xy": [
+        10,
+        14
+      ],
+      "reference_pixel_approx": [
+        873,
+        923
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 135,
+      "source_xy": [
+        6,
+        15
+      ],
+      "reference_pixel_approx": [
+        627,
+        984
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 136,
+      "source_xy": [
+        7,
+        15
+      ],
+      "reference_pixel_approx": [
+        689,
+        984
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 137,
+      "source_xy": [
+        8,
+        15
+      ],
+      "reference_pixel_approx": [
+        750,
+        984
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 6,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 138,
+      "source_xy": [
+        9,
+        15
+      ],
+      "reference_pixel_approx": [
+        811,
+        984
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 139,
+      "source_xy": [
+        10,
+        15
+      ],
+      "reference_pixel_approx": [
+        873,
+        984
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 2,
+      "road_degree": 4,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 140,
+      "source_xy": [
+        6,
+        16
+      ],
+      "reference_pixel_approx": [
+        627,
+        1043
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 141,
+      "source_xy": [
+        7,
+        16
+      ],
+      "reference_pixel_approx": [
+        689,
+        1043
+      ],
+      "reference_region": "bottom",
+      "source_kind": "headquarters",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 142,
+      "source_xy": [
+        8,
+        16
+      ],
+      "reference_pixel_approx": [
+        750,
+        1043
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 143,
+      "source_xy": [
+        9,
+        16
+      ],
+      "reference_pixel_approx": [
+        811,
+        1043
+      ],
+      "reference_region": "bottom",
+      "source_kind": "headquarters",
+      "source_seat": 3,
+      "rail_degree": 0,
+      "road_degree": 3,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    },
+    {
+      "id": 144,
+      "source_xy": [
+        10,
+        16
+      ],
+      "reference_pixel_approx": [
+        873,
+        1043
+      ],
+      "reference_region": "bottom",
+      "source_kind": "station",
+      "source_seat": 3,
+      "rail_degree": 1,
+      "road_degree": 2,
+      "current_0_1_landing_allowed": true,
+      "proposed_landing_allowed": true,
+      "extra_node_candidate_role": null,
+      "status": "visual_correspondence_draft_not_topology_ruling"
+    }
+  ],
+  "extra_node_observed_raw_endpoints": [],
+  "no_endpoint_caveat": "518条中未观测到，不等于已证明不允许落子",
+  "reference_only_rail_edges": [
+    {
+      "kind": "rails",
+      "from": 52,
+      "to": 53,
+      "coordinates": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 86,
+      "to": 87,
+      "coordinates": [
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 26,
+      "to": 37,
+      "coordinates": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 105,
+      "to": 116,
+      "coordinates": [
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 28,
+      "to": 39,
+      "coordinates": [
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 107,
+      "to": 118,
+      "coordinates": [
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 57,
+      "to": 58,
+      "coordinates": [
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    },
+    {
+      "kind": "rails",
+      "from": 91,
+      "to": 92,
+      "coordinates": [
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "source": "reference_only",
+      "witnesses": [],
+      "caveat": "endpoint compatibility is not independent proof of travel mode/path"
+    }
+  ]
+}

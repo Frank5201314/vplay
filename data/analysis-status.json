@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "scope": "manual_fully_visible_limited_depth_analysis",
+  "approval": "explicit_user_approval_25152d1_2026_11_11",
+  "implementation_status": "ready_for_player_review",
+  "user_acceptance": "pending",
+  "max_depth_ply": 4,
+  "default_node_budget": 20000,
+  "evaluation": "heuristic_score_not_win_probability",
+  "order": "explicit_user_selection_required",
+  "play_profile": "vplay-0.1.1-129-v1",
+  "formal_jgs": "blocked",
+  "hidden_search_and_ismcts": "blocked",
+  "r3b_r3c": "blocked",
+  "v_evidence": "frozen_155d732"
+}

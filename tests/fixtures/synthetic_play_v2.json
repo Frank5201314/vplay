@@ -1,0 +1,2052 @@
+{
+  "schema_version": 2,
+  "synthetic": true,
+  "nodes": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "roads": [
+        1,
+        29,
+        30,
+        60,
+        90,
+        120
+      ],
+      "rails": [],
+      "layout_slot": 0
+    },
+    {
+      "id": 1,
+      "x": 1,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "roads": [
+        0,
+        2,
+        31,
+        61,
+        91,
+        121
+      ],
+      "rails": [],
+      "layout_slot": 1
+    },
+    {
+      "id": 2,
+      "x": 2,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 2,
+      "roads": [
+        1,
+        3,
+        32,
+        62,
+        92,
+        122
+      ]
+    },
+    {
+      "id": 3,
+      "x": 3,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 3,
+      "roads": [
+        2,
+        4,
+        33,
+        63,
+        93,
+        123
+      ]
+    },
+    {
+      "id": 4,
+      "x": 4,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 4,
+      "roads": [
+        3,
+        5,
+        34,
+        64,
+        94,
+        124
+      ]
+    },
+    {
+      "id": 5,
+      "x": 5,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 5,
+      "roads": [
+        4,
+        6,
+        35,
+        65,
+        95,
+        125
+      ]
+    },
+    {
+      "id": 6,
+      "x": 6,
+      "y": 0,
+      "kind": "camp",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 6,
+      "roads": [
+        5,
+        7,
+        36,
+        66,
+        96,
+        126
+      ]
+    },
+    {
+      "id": 7,
+      "x": 7,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 7,
+      "roads": [
+        6,
+        8,
+        37,
+        67,
+        97,
+        127
+      ]
+    },
+    {
+      "id": 8,
+      "x": 8,
+      "y": 0,
+      "kind": "camp",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 8,
+      "roads": [
+        7,
+        9,
+        38,
+        68,
+        98,
+        128
+      ]
+    },
+    {
+      "id": 9,
+      "x": 9,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 9,
+      "roads": [
+        8,
+        10,
+        39,
+        69,
+        99
+      ]
+    },
+    {
+      "id": 10,
+      "x": 10,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 10,
+      "roads": [
+        9,
+        11,
+        40,
+        70,
+        100
+      ]
+    },
+    {
+      "id": 11,
+      "x": 11,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 11,
+      "roads": [
+        10,
+        12,
+        41,
+        71,
+        101
+      ]
+    },
+    {
+      "id": 12,
+      "x": 12,
+      "y": 0,
+      "kind": "camp",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 12,
+      "roads": [
+        11,
+        13,
+        42,
+        72,
+        102
+      ]
+    },
+    {
+      "id": 13,
+      "x": 13,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 13,
+      "roads": [
+        12,
+        14,
+        43,
+        73,
+        103
+      ]
+    },
+    {
+      "id": 14,
+      "x": 14,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 14,
+      "roads": [
+        13,
+        15,
+        44,
+        74,
+        104
+      ]
+    },
+    {
+      "id": 15,
+      "x": 15,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 15,
+      "roads": [
+        14,
+        16,
+        45,
+        75,
+        105
+      ]
+    },
+    {
+      "id": 16,
+      "x": 16,
+      "y": 0,
+      "kind": "camp",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 16,
+      "roads": [
+        15,
+        17,
+        46,
+        76,
+        106
+      ]
+    },
+    {
+      "id": 17,
+      "x": 17,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 17,
+      "roads": [
+        16,
+        18,
+        47,
+        77,
+        107
+      ]
+    },
+    {
+      "id": 18,
+      "x": 18,
+      "y": 0,
+      "kind": "camp",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 18,
+      "roads": [
+        17,
+        19,
+        48,
+        78,
+        108
+      ]
+    },
+    {
+      "id": 19,
+      "x": 19,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 19,
+      "roads": [
+        18,
+        20,
+        49,
+        79,
+        109
+      ]
+    },
+    {
+      "id": 20,
+      "x": 20,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 20,
+      "roads": [
+        19,
+        21,
+        50,
+        80,
+        110
+      ]
+    },
+    {
+      "id": 21,
+      "x": 21,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 21,
+      "roads": [
+        20,
+        22,
+        51,
+        81,
+        111
+      ]
+    },
+    {
+      "id": 22,
+      "x": 22,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 22,
+      "roads": [
+        21,
+        23,
+        52,
+        82,
+        112
+      ]
+    },
+    {
+      "id": 23,
+      "x": 23,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 23,
+      "roads": [
+        22,
+        24,
+        53,
+        83,
+        113
+      ]
+    },
+    {
+      "id": 24,
+      "x": 24,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 24,
+      "roads": [
+        23,
+        25,
+        54,
+        84,
+        114
+      ]
+    },
+    {
+      "id": 25,
+      "x": 25,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 25,
+      "roads": [
+        24,
+        26,
+        55,
+        85,
+        115
+      ]
+    },
+    {
+      "id": 26,
+      "x": 26,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 26,
+      "roads": [
+        25,
+        27,
+        56,
+        86,
+        116
+      ]
+    },
+    {
+      "id": 27,
+      "x": 27,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 27,
+      "roads": [
+        26,
+        28,
+        57,
+        87,
+        117
+      ]
+    },
+    {
+      "id": 28,
+      "x": 28,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 28,
+      "roads": [
+        27,
+        29,
+        58,
+        88,
+        118
+      ]
+    },
+    {
+      "id": 29,
+      "x": 29,
+      "y": 0,
+      "kind": "station",
+      "seat": 0,
+      "rails": [],
+      "layout_slot": 29,
+      "roads": [
+        0,
+        28,
+        59,
+        89,
+        119
+      ]
+    },
+    {
+      "id": 30,
+      "x": 30,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 0,
+      "roads": [
+        0,
+        31,
+        59,
+        60,
+        90
+      ]
+    },
+    {
+      "id": 31,
+      "x": 31,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 1,
+      "roads": [
+        1,
+        30,
+        32,
+        61,
+        91
+      ]
+    },
+    {
+      "id": 32,
+      "x": 32,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 2,
+      "roads": [
+        2,
+        31,
+        33,
+        62,
+        92
+      ]
+    },
+    {
+      "id": 33,
+      "x": 33,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 3,
+      "roads": [
+        3,
+        32,
+        34,
+        63,
+        93
+      ]
+    },
+    {
+      "id": 34,
+      "x": 34,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 4,
+      "roads": [
+        4,
+        33,
+        35,
+        64,
+        94
+      ]
+    },
+    {
+      "id": 35,
+      "x": 35,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 5,
+      "roads": [
+        5,
+        34,
+        36,
+        65,
+        95
+      ]
+    },
+    {
+      "id": 36,
+      "x": 36,
+      "y": 0,
+      "kind": "camp",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 6,
+      "roads": [
+        6,
+        35,
+        37,
+        66,
+        96
+      ]
+    },
+    {
+      "id": 37,
+      "x": 37,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 7,
+      "roads": [
+        7,
+        36,
+        38,
+        67,
+        97
+      ]
+    },
+    {
+      "id": 38,
+      "x": 38,
+      "y": 0,
+      "kind": "camp",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 8,
+      "roads": [
+        8,
+        37,
+        39,
+        68,
+        98
+      ]
+    },
+    {
+      "id": 39,
+      "x": 39,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 9,
+      "roads": [
+        9,
+        38,
+        40,
+        69,
+        99
+      ]
+    },
+    {
+      "id": 40,
+      "x": 40,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 10,
+      "roads": [
+        10,
+        39,
+        41,
+        70,
+        100
+      ]
+    },
+    {
+      "id": 41,
+      "x": 41,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 11,
+      "roads": [
+        11,
+        40,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "id": 42,
+      "x": 42,
+      "y": 0,
+      "kind": "camp",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 12,
+      "roads": [
+        12,
+        41,
+        43,
+        72,
+        102
+      ]
+    },
+    {
+      "id": 43,
+      "x": 43,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 13,
+      "roads": [
+        13,
+        42,
+        44,
+        73,
+        103
+      ]
+    },
+    {
+      "id": 44,
+      "x": 44,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 14,
+      "roads": [
+        14,
+        43,
+        45,
+        74,
+        104
+      ]
+    },
+    {
+      "id": 45,
+      "x": 45,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 15,
+      "roads": [
+        15,
+        44,
+        46,
+        75,
+        105
+      ]
+    },
+    {
+      "id": 46,
+      "x": 46,
+      "y": 0,
+      "kind": "camp",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 16,
+      "roads": [
+        16,
+        45,
+        47,
+        76,
+        106
+      ]
+    },
+    {
+      "id": 47,
+      "x": 47,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 17,
+      "roads": [
+        17,
+        46,
+        48,
+        77,
+        107
+      ]
+    },
+    {
+      "id": 48,
+      "x": 48,
+      "y": 0,
+      "kind": "camp",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 18,
+      "roads": [
+        18,
+        47,
+        49,
+        78,
+        108
+      ]
+    },
+    {
+      "id": 49,
+      "x": 49,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 19,
+      "roads": [
+        19,
+        48,
+        50,
+        79,
+        109
+      ]
+    },
+    {
+      "id": 50,
+      "x": 50,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 20,
+      "roads": [
+        20,
+        49,
+        51,
+        80,
+        110
+      ]
+    },
+    {
+      "id": 51,
+      "x": 51,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 21,
+      "roads": [
+        21,
+        50,
+        52,
+        81,
+        111
+      ]
+    },
+    {
+      "id": 52,
+      "x": 52,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 22,
+      "roads": [
+        22,
+        51,
+        53,
+        82,
+        112
+      ]
+    },
+    {
+      "id": 53,
+      "x": 53,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 23,
+      "roads": [
+        23,
+        52,
+        54,
+        83,
+        113
+      ]
+    },
+    {
+      "id": 54,
+      "x": 54,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 24,
+      "roads": [
+        24,
+        53,
+        55,
+        84,
+        114
+      ]
+    },
+    {
+      "id": 55,
+      "x": 55,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 25,
+      "roads": [
+        25,
+        54,
+        56,
+        85,
+        115
+      ]
+    },
+    {
+      "id": 56,
+      "x": 56,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 26,
+      "roads": [
+        26,
+        55,
+        57,
+        86,
+        116
+      ]
+    },
+    {
+      "id": 57,
+      "x": 57,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 27,
+      "roads": [
+        27,
+        56,
+        58,
+        87,
+        117
+      ]
+    },
+    {
+      "id": 58,
+      "x": 58,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 28,
+      "roads": [
+        28,
+        57,
+        59,
+        88,
+        118
+      ]
+    },
+    {
+      "id": 59,
+      "x": 59,
+      "y": 0,
+      "kind": "station",
+      "seat": 1,
+      "rails": [],
+      "layout_slot": 29,
+      "roads": [
+        29,
+        30,
+        58,
+        89,
+        119
+      ]
+    },
+    {
+      "id": 60,
+      "x": 60,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 0,
+      "roads": [
+        0,
+        30,
+        61,
+        89,
+        90
+      ]
+    },
+    {
+      "id": 61,
+      "x": 61,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 1,
+      "roads": [
+        1,
+        31,
+        60,
+        62,
+        91
+      ]
+    },
+    {
+      "id": 62,
+      "x": 62,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 2,
+      "roads": [
+        2,
+        32,
+        61,
+        63,
+        92
+      ]
+    },
+    {
+      "id": 63,
+      "x": 63,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 3,
+      "roads": [
+        3,
+        33,
+        62,
+        64,
+        93
+      ]
+    },
+    {
+      "id": 64,
+      "x": 64,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 4,
+      "roads": [
+        4,
+        34,
+        63,
+        65,
+        94
+      ]
+    },
+    {
+      "id": 65,
+      "x": 65,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 5,
+      "roads": [
+        5,
+        35,
+        64,
+        66,
+        95
+      ]
+    },
+    {
+      "id": 66,
+      "x": 66,
+      "y": 0,
+      "kind": "camp",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 6,
+      "roads": [
+        6,
+        36,
+        65,
+        67,
+        96
+      ]
+    },
+    {
+      "id": 67,
+      "x": 67,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 7,
+      "roads": [
+        7,
+        37,
+        66,
+        68,
+        97
+      ]
+    },
+    {
+      "id": 68,
+      "x": 68,
+      "y": 0,
+      "kind": "camp",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 8,
+      "roads": [
+        8,
+        38,
+        67,
+        69,
+        98
+      ]
+    },
+    {
+      "id": 69,
+      "x": 69,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 9,
+      "roads": [
+        9,
+        39,
+        68,
+        70,
+        99
+      ]
+    },
+    {
+      "id": 70,
+      "x": 70,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 10,
+      "roads": [
+        10,
+        40,
+        69,
+        71,
+        100
+      ]
+    },
+    {
+      "id": 71,
+      "x": 71,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 11,
+      "roads": [
+        11,
+        41,
+        70,
+        72,
+        101
+      ]
+    },
+    {
+      "id": 72,
+      "x": 72,
+      "y": 0,
+      "kind": "camp",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 12,
+      "roads": [
+        12,
+        42,
+        71,
+        73,
+        102
+      ]
+    },
+    {
+      "id": 73,
+      "x": 73,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 13,
+      "roads": [
+        13,
+        43,
+        72,
+        74,
+        103
+      ]
+    },
+    {
+      "id": 74,
+      "x": 74,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 14,
+      "roads": [
+        14,
+        44,
+        73,
+        75,
+        104
+      ]
+    },
+    {
+      "id": 75,
+      "x": 75,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 15,
+      "roads": [
+        15,
+        45,
+        74,
+        76,
+        105
+      ]
+    },
+    {
+      "id": 76,
+      "x": 76,
+      "y": 0,
+      "kind": "camp",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 16,
+      "roads": [
+        16,
+        46,
+        75,
+        77,
+        106
+      ]
+    },
+    {
+      "id": 77,
+      "x": 77,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 17,
+      "roads": [
+        17,
+        47,
+        76,
+        78,
+        107
+      ]
+    },
+    {
+      "id": 78,
+      "x": 78,
+      "y": 0,
+      "kind": "camp",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 18,
+      "roads": [
+        18,
+        48,
+        77,
+        79,
+        108
+      ]
+    },
+    {
+      "id": 79,
+      "x": 79,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 19,
+      "roads": [
+        19,
+        49,
+        78,
+        80,
+        109
+      ]
+    },
+    {
+      "id": 80,
+      "x": 80,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 20,
+      "roads": [
+        20,
+        50,
+        79,
+        81,
+        110
+      ]
+    },
+    {
+      "id": 81,
+      "x": 81,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 21,
+      "roads": [
+        21,
+        51,
+        80,
+        82,
+        111
+      ]
+    },
+    {
+      "id": 82,
+      "x": 82,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 22,
+      "roads": [
+        22,
+        52,
+        81,
+        83,
+        112
+      ]
+    },
+    {
+      "id": 83,
+      "x": 83,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 23,
+      "roads": [
+        23,
+        53,
+        82,
+        84,
+        113
+      ]
+    },
+    {
+      "id": 84,
+      "x": 84,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 24,
+      "roads": [
+        24,
+        54,
+        83,
+        85,
+        114
+      ]
+    },
+    {
+      "id": 85,
+      "x": 85,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 25,
+      "roads": [
+        25,
+        55,
+        84,
+        86,
+        115
+      ]
+    },
+    {
+      "id": 86,
+      "x": 86,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 26,
+      "roads": [
+        26,
+        56,
+        85,
+        87,
+        116
+      ]
+    },
+    {
+      "id": 87,
+      "x": 87,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 27,
+      "roads": [
+        27,
+        57,
+        86,
+        88,
+        117
+      ]
+    },
+    {
+      "id": 88,
+      "x": 88,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 28,
+      "roads": [
+        28,
+        58,
+        87,
+        89,
+        118
+      ]
+    },
+    {
+      "id": 89,
+      "x": 89,
+      "y": 0,
+      "kind": "station",
+      "seat": 2,
+      "rails": [],
+      "layout_slot": 29,
+      "roads": [
+        29,
+        59,
+        60,
+        88,
+        119
+      ]
+    },
+    {
+      "id": 90,
+      "x": 90,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 0,
+      "roads": [
+        0,
+        30,
+        60,
+        91,
+        119
+      ]
+    },
+    {
+      "id": 91,
+      "x": 91,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 1,
+      "roads": [
+        1,
+        31,
+        61,
+        90,
+        92
+      ]
+    },
+    {
+      "id": 92,
+      "x": 92,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 2,
+      "roads": [
+        2,
+        32,
+        62,
+        91,
+        93
+      ]
+    },
+    {
+      "id": 93,
+      "x": 93,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 3,
+      "roads": [
+        3,
+        33,
+        63,
+        92,
+        94
+      ]
+    },
+    {
+      "id": 94,
+      "x": 94,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 4,
+      "roads": [
+        4,
+        34,
+        64,
+        93,
+        95
+      ]
+    },
+    {
+      "id": 95,
+      "x": 95,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 5,
+      "roads": [
+        5,
+        35,
+        65,
+        94,
+        96
+      ]
+    },
+    {
+      "id": 96,
+      "x": 96,
+      "y": 0,
+      "kind": "camp",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 6,
+      "roads": [
+        6,
+        36,
+        66,
+        95,
+        97
+      ]
+    },
+    {
+      "id": 97,
+      "x": 97,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 7,
+      "roads": [
+        7,
+        37,
+        67,
+        96,
+        98
+      ]
+    },
+    {
+      "id": 98,
+      "x": 98,
+      "y": 0,
+      "kind": "camp",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 8,
+      "roads": [
+        8,
+        38,
+        68,
+        97,
+        99
+      ]
+    },
+    {
+      "id": 99,
+      "x": 99,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 9,
+      "roads": [
+        9,
+        39,
+        69,
+        98,
+        100
+      ]
+    },
+    {
+      "id": 100,
+      "x": 100,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 10,
+      "roads": [
+        10,
+        40,
+        70,
+        99,
+        101
+      ]
+    },
+    {
+      "id": 101,
+      "x": 101,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 11,
+      "roads": [
+        11,
+        41,
+        71,
+        100,
+        102
+      ]
+    },
+    {
+      "id": 102,
+      "x": 102,
+      "y": 0,
+      "kind": "camp",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 12,
+      "roads": [
+        12,
+        42,
+        72,
+        101,
+        103
+      ]
+    },
+    {
+      "id": 103,
+      "x": 103,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 13,
+      "roads": [
+        13,
+        43,
+        73,
+        102,
+        104
+      ]
+    },
+    {
+      "id": 104,
+      "x": 104,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 14,
+      "roads": [
+        14,
+        44,
+        74,
+        103,
+        105
+      ]
+    },
+    {
+      "id": 105,
+      "x": 105,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 15,
+      "roads": [
+        15,
+        45,
+        75,
+        104,
+        106
+      ]
+    },
+    {
+      "id": 106,
+      "x": 106,
+      "y": 0,
+      "kind": "camp",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 16,
+      "roads": [
+        16,
+        46,
+        76,
+        105,
+        107
+      ]
+    },
+    {
+      "id": 107,
+      "x": 107,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 17,
+      "roads": [
+        17,
+        47,
+        77,
+        106,
+        108
+      ]
+    },
+    {
+      "id": 108,
+      "x": 108,
+      "y": 0,
+      "kind": "camp",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 18,
+      "roads": [
+        18,
+        48,
+        78,
+        107,
+        109
+      ]
+    },
+    {
+      "id": 109,
+      "x": 109,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 19,
+      "roads": [
+        19,
+        49,
+        79,
+        108,
+        110
+      ]
+    },
+    {
+      "id": 110,
+      "x": 110,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 20,
+      "roads": [
+        20,
+        50,
+        80,
+        109,
+        111
+      ]
+    },
+    {
+      "id": 111,
+      "x": 111,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 21,
+      "roads": [
+        21,
+        51,
+        81,
+        110,
+        112
+      ]
+    },
+    {
+      "id": 112,
+      "x": 112,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 22,
+      "roads": [
+        22,
+        52,
+        82,
+        111,
+        113
+      ]
+    },
+    {
+      "id": 113,
+      "x": 113,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 23,
+      "roads": [
+        23,
+        53,
+        83,
+        112,
+        114
+      ]
+    },
+    {
+      "id": 114,
+      "x": 114,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 24,
+      "roads": [
+        24,
+        54,
+        84,
+        113,
+        115
+      ]
+    },
+    {
+      "id": 115,
+      "x": 115,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 25,
+      "roads": [
+        25,
+        55,
+        85,
+        114,
+        116
+      ]
+    },
+    {
+      "id": 116,
+      "x": 116,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 26,
+      "roads": [
+        26,
+        56,
+        86,
+        115,
+        117
+      ]
+    },
+    {
+      "id": 117,
+      "x": 117,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 27,
+      "roads": [
+        27,
+        57,
+        87,
+        116,
+        118
+      ]
+    },
+    {
+      "id": 118,
+      "x": 118,
+      "y": 0,
+      "kind": "headquarters",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 28,
+      "roads": [
+        28,
+        58,
+        88,
+        117,
+        119
+      ]
+    },
+    {
+      "id": 119,
+      "x": 119,
+      "y": 0,
+      "kind": "station",
+      "seat": 3,
+      "rails": [],
+      "layout_slot": 29,
+      "roads": [
+        29,
+        59,
+        89,
+        90,
+        118
+      ]
+    },
+    {
+      "id": 120,
+      "x": 120,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        0,
+        121,
+        128
+      ]
+    },
+    {
+      "id": 121,
+      "x": 121,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        1,
+        120,
+        122
+      ]
+    },
+    {
+      "id": 122,
+      "x": 122,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        2,
+        121,
+        123
+      ]
+    },
+    {
+      "id": 123,
+      "x": 123,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        3,
+        122,
+        124
+      ]
+    },
+    {
+      "id": 124,
+      "x": 124,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        4,
+        123,
+        125
+      ]
+    },
+    {
+      "id": 125,
+      "x": 125,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        5,
+        124,
+        126
+      ]
+    },
+    {
+      "id": 126,
+      "x": 126,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        6,
+        125,
+        127
+      ]
+    },
+    {
+      "id": 127,
+      "x": 127,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        7,
+        126,
+        128
+      ]
+    },
+    {
+      "id": 128,
+      "x": 128,
+      "y": 0,
+      "kind": "station",
+      "seat": null,
+      "rails": [],
+      "roads": [
+        8,
+        120,
+        127
+      ]
+    }
+  ]
+}

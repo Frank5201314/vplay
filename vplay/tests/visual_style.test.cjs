@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const R=require('../web/render.js'),board=JSON.parse(fs.readFileSync('data/board.json','utf8'));
+const pieces=[0,1,2,3].map(seat=>({node:board.nodes.find(n=>n.seat===seat).id,seat,piece:'司令'}));
+const svg=R.boardSvg(board,pieces,null,[],null);
+assert.equal((svg.match(/<circle class="camp-node"/g)||[]).length,20,'all camps are circular');
+assert.equal((svg.match(/class="rail-ties"/g)||[]).length,104,'each existing rail has ties');
+assert.equal((svg.match(/data-rail-edge=/g)||[]).length,104,'every rail retains its source-edge identifier');
+assert.ok(svg.includes('rotate(90 ')&&svg.includes('rotate(-90 '),'side camps orient piece cards');
+assert.equal((svg.match(/class="arc-edge"/g)||[]).length,4);
+console.log('A-only visual style assertions passed; this does not approve 129/145 or the 8 pending edges');

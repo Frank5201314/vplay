@@ -1,0 +1,8 @@
+{"schema_version":2,"synthetic":true,"nodes":[
+ {"id":0,"x":40,"y":90,"kind":"station","seat":0,"roads":[3],"rails":[{"to":1,"arc":false}]},
+ {"id":1,"x":-8,"y":2,"kind":"station","seat":null,"rails":[{"to":0,"arc":false},{"to":2,"arc":true},{"to":4,"arc":false}],"rail_through":[[0,2],[2,0]]},
+ {"id":2,"x":17,"y":-6,"kind":"station","seat":1,"rails":[{"to":1,"arc":true},{"to":5,"arc":true}],"rail_through":[[1,5],[5,1]]},
+ {"id":3,"x":3,"y":0,"kind":"camp","seat":1,"roads":[0,4]},
+ {"id":4,"x":4,"y":0,"kind":"headquarters","seat":2,"roads":[3],"rails":[{"to":1,"arc":false}]},
+ {"id":5,"x":5,"y":0,"kind":"station","seat":3,"rails":[{"to":2,"arc":true}]}
+]}

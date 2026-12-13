@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const R=require('../web/render.js');
+const board=JSON.parse(fs.readFileSync('data/board.json','utf8'));
+const node=board.nodes[0];
+const svg=R.boardSvg(board,[{node:node.id,seat:0,piece:'军长'}],node.id,[board.nodes[1].id],null);
+assert.equal((svg.match(/data-node-id=/g)||[]).length,145);
+assert.equal((svg.match(/class="road-edge"/g)||[]).length,324);
+assert.equal((svg.match(/class="arc-edge"/g)||[]).length,4);
+assert.equal((svg.match(/class="rail-edge"/g)||[]).length,100);
+assert.ok(svg.includes('军长')&&svg.includes('selected'));
+assert.ok(!R.esc('<script>').includes('<script>'));
+console.log('V-Play render: topology counts, piece/selection, escaping passed');

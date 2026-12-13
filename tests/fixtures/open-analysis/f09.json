@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "F09",
+  "name": "队友接应允许有利交换",
+  "source": "人工已知身份；在搜索实现前锁定；非JGS解码",
+  "play_profile": "vplay-0.1.1-129-v1",
+  "root_seat": 0,
+  "analysis_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "max_depth": 3,
+  "node_budget": 20000,
+  "rule_scope": "Q58/Q59已批准V-Play实验运动配置；战术见证只使用已确认不同级/炸弹/工兵克雷战果，不采纳未决同级与终局效果",
+  "initial_pieces": [
+    {
+      "node": 16,
+      "seat": 0,
+      "piece": "团长"
+    },
+    {
+      "node": 15,
+      "seat": 1,
+      "piece": "连长"
+    },
+    {
+      "node": 25,
+      "seat": 1,
+      "piece": "军长"
+    },
+    {
+      "node": 36,
+      "seat": 2,
+      "piece": "炸弹"
+    },
+    {
+      "node": 132,
+      "seat": 2,
+      "piece": "排长"
+    },
+    {
+      "node": 66,
+      "seat": 3,
+      "piece": "连长"
+    },
+    {
+      "node": 122,
+      "seat": 1,
+      "piece": "团长"
+    }
+  ],
+  "node_coordinates": {
+    "11": [
+      7,
+      2
+    ],
+    "15": [
+      6,
+      3
+    ],
+    "16": [
+      7,
+      3
+    ],
+    "20": [
+      6,
+      4
+    ],
+    "25": [
+      6,
+      5
+    ],
+    "66": [
+      2,
+      8
+    ],
+    "122": [
+      8,
+      12
+    ],
+    "132": [
+      8,
+      14
+    ],
+    "36": [
+      6,
+      6
+    ],
+    "26": [
+      7,
+      5
+    ]
+  },
+  "expected": {
+    "criterion": "prefer_acceptable",
+    "acceptable_actions": [
+      {
+        "seat": 0,
+        "from": 16,
+        "to": 15
+      }
+    ],
+    "forbidden_actions": [],
+    "rationale": "团长吃连长+180，军长若反吃团长-320，队友炸弹再炸军长+300，团队净收益160。军长在25可安静走26逃离炸弹，因此root进入行营不能额外困杀军长。没有队友时同样贪吃净亏140。"
+  },
+  "witnesses": [
+    {
+      "label": "同队真实三步接应",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 16,
+          "to": 15,
+          "battle": "attacker_wins",
+          "material_delta": 180
+        },
+        {
+          "seat": 1,
+          "from": 25,
+          "to": 15,
+          "battle": "attacker_wins",
+          "material_delta": -320
+        },
+        {
+          "seat": 2,
+          "from": 36,
+          "to": 15,
+          "battle": "both_die",
+          "material_delta": 300
+        }
+      ],
+      "total_material_delta": 160
+    },
+    {
+      "label": "安静进入行营",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 16,
+          "to": 11,
+          "battle": null,
+          "material_delta": 0
+        }
+      ],
+      "total_material_delta": 0
+    },
+    {
+      "label": "安静进入行营后军长有安全逃路",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 16,
+          "to": 11,
+          "battle": null,
+          "material_delta": 0
+        },
+        {
+          "seat": 1,
+          "from": 25,
+          "to": 26,
+          "battle": null,
+          "material_delta": 0
+        }
+      ],
+      "total_material_delta": 0,
+      "forbidden_followup": {
+        "seat": 2,
+        "from": 36,
+        "to": 26
+      }
+    }
+  ],
+  "contract_notes": [
+    "A0手算修订：原军长20/炸弹25布局允许root16到21困住军长，不能只锁16到15为正确。搜索实现/运行之前独立复核，将军长改25、炸弹改36，保留相同接应战果并增加军长26逃路。"
+  ]
+}

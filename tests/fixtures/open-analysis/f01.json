@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "F01",
+  "name": "安全获子：铁路吃师长优于公路吃连长",
+  "source": "人工已知身份；在搜索实现前锁定；非JGS解码",
+  "play_profile": "vplay-0.1.1-129-v1",
+  "root_seat": 0,
+  "analysis_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "max_depth": 2,
+  "node_budget": 20000,
+  "rule_scope": "Q58/Q59已批准V-Play实验运动配置；战术见证只使用已确认不同级/炸弹/工兵克雷战果，不采纳未决同级与终局效果",
+  "initial_pieces": [
+    {
+      "node": 5,
+      "seat": 0,
+      "piece": "军长"
+    },
+    {
+      "node": 9,
+      "seat": 1,
+      "piece": "师长"
+    },
+    {
+      "node": 0,
+      "seat": 1,
+      "piece": "连长"
+    },
+    {
+      "node": 132,
+      "seat": 2,
+      "piece": "排长"
+    },
+    {
+      "node": 66,
+      "seat": 3,
+      "piece": "连长"
+    },
+    {
+      "node": 122,
+      "seat": 1,
+      "piece": "团长"
+    }
+  ],
+  "node_coordinates": {
+    "0": [
+      6,
+      0
+    ],
+    "5": [
+      6,
+      1
+    ],
+    "9": [
+      10,
+      1
+    ],
+    "66": [
+      2,
+      8
+    ],
+    "122": [
+      8,
+      12
+    ],
+    "132": [
+      8,
+      14
+    ]
+  },
+  "expected": {
+    "criterion": "prefer_acceptable",
+    "acceptable_actions": [
+      {
+        "seat": 0,
+        "from": 5,
+        "to": 9
+      }
+    ],
+    "forbidden_actions": [
+      {
+        "seat": 0,
+        "from": 5,
+        "to": 0
+      }
+    ],
+    "rationale": "两次攻击均安全且无反吃。师长+600，连长+180。"
+  },
+  "witnesses": [
+    {
+      "label": "安全取师",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 5,
+          "to": 9,
+          "battle": "attacker_wins",
+          "material_delta": 600
+        }
+      ],
+      "total_material_delta": 600
+    },
+    {
+      "label": "较小收益",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 5,
+          "to": 0,
+          "battle": "attacker_wins",
+          "material_delta": 180
+        }
+      ],
+      "total_material_delta": 180
+    }
+  ]
+}

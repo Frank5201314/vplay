@@ -1,0 +1,15 @@
+[package]
+name = "junqi-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "junqi"
+path = "src/main.rs"
+
+[dependencies]
+junqi-core.workspace = true
+junqi-replay.workspace = true
+junqi-sim.workspace = true
+serde_json.workspace = true

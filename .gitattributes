@@ -1,0 +1,4 @@
+# Preserve the byte-for-byte evidence supplied in the material package.
+materials/jgs-v2/** -text
+*.jgs binary
+/data/vplay-endgames.json text eol=lf

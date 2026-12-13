@@ -1,0 +1,10 @@
+[package]
+name = "junqi-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+junqi-core.workspace = true
+junqi-info.workspace = true
+serde.workspace = true

@@ -1,0 +1,1390 @@
+{
+  "schema_version": 1,
+  "ruling_status": "approved_vplay_only",
+  "source_fingerprint_fnv64": "b37512051df57a78",
+  "reference_image_sha256": "546e9392a3c53d4195a4f665d7f77cfae758864671efb6d12d71a0f0196cc37c",
+  "width": 992,
+  "height": 992,
+  "positions": [
+    {
+      "node_id": 0,
+      "x": 384,
+      "y": 48,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 1,
+      "x": 440,
+      "y": 48,
+      "region": "top",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 2,
+      "x": 496,
+      "y": 48,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 3,
+      "x": 552,
+      "y": 48,
+      "region": "top",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 4,
+      "x": 608,
+      "y": 48,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 5,
+      "x": 384,
+      "y": 104,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 6,
+      "x": 440,
+      "y": 104,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 7,
+      "x": 496,
+      "y": 104,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 8,
+      "x": 552,
+      "y": 104,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 9,
+      "x": 608,
+      "y": 104,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 10,
+      "x": 384,
+      "y": 160,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 11,
+      "x": 440,
+      "y": 160,
+      "region": "top",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 12,
+      "x": 496,
+      "y": 160,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 13,
+      "x": 552,
+      "y": 160,
+      "region": "top",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 14,
+      "x": 608,
+      "y": 160,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 15,
+      "x": 384,
+      "y": 216,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 16,
+      "x": 440,
+      "y": 216,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 17,
+      "x": 496,
+      "y": 216,
+      "region": "top",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 18,
+      "x": 552,
+      "y": 216,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 19,
+      "x": 608,
+      "y": 216,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 20,
+      "x": 384,
+      "y": 272,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 21,
+      "x": 440,
+      "y": 272,
+      "region": "top",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 22,
+      "x": 496,
+      "y": 272,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 23,
+      "x": 552,
+      "y": 272,
+      "region": "top",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 24,
+      "x": 608,
+      "y": 272,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 25,
+      "x": 384,
+      "y": 328,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 26,
+      "x": 440,
+      "y": 328,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 27,
+      "x": 496,
+      "y": 328,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 28,
+      "x": 552,
+      "y": 328,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 29,
+      "x": 608,
+      "y": 328,
+      "region": "top",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 30,
+      "x": 48,
+      "y": 384,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 31,
+      "x": 104,
+      "y": 384,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 32,
+      "x": 160,
+      "y": 384,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 33,
+      "x": 216,
+      "y": 384,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 34,
+      "x": 272,
+      "y": 384,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 35,
+      "x": 328,
+      "y": 384,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 36,
+      "x": 384,
+      "y": 384,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 38,
+      "x": 496,
+      "y": 384,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 40,
+      "x": 608,
+      "y": 384,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 41,
+      "x": 664,
+      "y": 384,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 42,
+      "x": 720,
+      "y": 384,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 43,
+      "x": 776,
+      "y": 384,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 44,
+      "x": 832,
+      "y": 384,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 45,
+      "x": 888,
+      "y": 384,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 46,
+      "x": 944,
+      "y": 384,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 47,
+      "x": 48,
+      "y": 440,
+      "region": "left",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 48,
+      "x": 104,
+      "y": 440,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 49,
+      "x": 160,
+      "y": 440,
+      "region": "left",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 50,
+      "x": 216,
+      "y": 440,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 51,
+      "x": 272,
+      "y": 440,
+      "region": "left",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 52,
+      "x": 328,
+      "y": 440,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 58,
+      "x": 664,
+      "y": 440,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 59,
+      "x": 720,
+      "y": 440,
+      "region": "right",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 60,
+      "x": 776,
+      "y": 440,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 61,
+      "x": 832,
+      "y": 440,
+      "region": "right",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 62,
+      "x": 888,
+      "y": 440,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 63,
+      "x": 944,
+      "y": 440,
+      "region": "right",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 64,
+      "x": 48,
+      "y": 496,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 65,
+      "x": 104,
+      "y": 496,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 66,
+      "x": 160,
+      "y": 496,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 67,
+      "x": 216,
+      "y": 496,
+      "region": "left",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 68,
+      "x": 272,
+      "y": 496,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 69,
+      "x": 328,
+      "y": 496,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 70,
+      "x": 384,
+      "y": 496,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 72,
+      "x": 496,
+      "y": 496,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 74,
+      "x": 608,
+      "y": 496,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 75,
+      "x": 664,
+      "y": 496,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 76,
+      "x": 720,
+      "y": 496,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 77,
+      "x": 776,
+      "y": 496,
+      "region": "right",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 78,
+      "x": 832,
+      "y": 496,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 79,
+      "x": 888,
+      "y": 496,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 80,
+      "x": 944,
+      "y": 496,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 81,
+      "x": 48,
+      "y": 552,
+      "region": "left",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 82,
+      "x": 104,
+      "y": 552,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 83,
+      "x": 160,
+      "y": 552,
+      "region": "left",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 84,
+      "x": 216,
+      "y": 552,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 85,
+      "x": 272,
+      "y": 552,
+      "region": "left",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 86,
+      "x": 328,
+      "y": 552,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 92,
+      "x": 664,
+      "y": 552,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 93,
+      "x": 720,
+      "y": 552,
+      "region": "right",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 94,
+      "x": 776,
+      "y": 552,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 95,
+      "x": 832,
+      "y": 552,
+      "region": "right",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 96,
+      "x": 888,
+      "y": 552,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 97,
+      "x": 944,
+      "y": 552,
+      "region": "right",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 98,
+      "x": 48,
+      "y": 608,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 99,
+      "x": 104,
+      "y": 608,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 100,
+      "x": 160,
+      "y": 608,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 101,
+      "x": 216,
+      "y": 608,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 102,
+      "x": 272,
+      "y": 608,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 103,
+      "x": 328,
+      "y": 608,
+      "region": "left",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 90
+    },
+    {
+      "node_id": 104,
+      "x": 384,
+      "y": 608,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 106,
+      "x": 496,
+      "y": 608,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 108,
+      "x": 608,
+      "y": 608,
+      "region": "center",
+      "kind": "rail_junction",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 109,
+      "x": 664,
+      "y": 608,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 110,
+      "x": 720,
+      "y": 608,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 111,
+      "x": 776,
+      "y": 608,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 112,
+      "x": 832,
+      "y": 608,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 113,
+      "x": 888,
+      "y": 608,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 114,
+      "x": 944,
+      "y": 608,
+      "region": "right",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": -90
+    },
+    {
+      "node_id": 115,
+      "x": 384,
+      "y": 664,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 116,
+      "x": 440,
+      "y": 664,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 117,
+      "x": 496,
+      "y": 664,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 118,
+      "x": 552,
+      "y": 664,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 119,
+      "x": 608,
+      "y": 664,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 120,
+      "x": 384,
+      "y": 720,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 121,
+      "x": 440,
+      "y": 720,
+      "region": "bottom",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 122,
+      "x": 496,
+      "y": 720,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 123,
+      "x": 552,
+      "y": 720,
+      "region": "bottom",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 124,
+      "x": 608,
+      "y": 720,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 125,
+      "x": 384,
+      "y": 776,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 126,
+      "x": 440,
+      "y": 776,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 127,
+      "x": 496,
+      "y": 776,
+      "region": "bottom",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 128,
+      "x": 552,
+      "y": 776,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 129,
+      "x": 608,
+      "y": 776,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 130,
+      "x": 384,
+      "y": 832,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 131,
+      "x": 440,
+      "y": 832,
+      "region": "bottom",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 132,
+      "x": 496,
+      "y": 832,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 133,
+      "x": 552,
+      "y": 832,
+      "region": "bottom",
+      "kind": "camp",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 134,
+      "x": 608,
+      "y": 832,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 135,
+      "x": 384,
+      "y": 888,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 136,
+      "x": 440,
+      "y": 888,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 137,
+      "x": 496,
+      "y": 888,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 138,
+      "x": 552,
+      "y": 888,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 139,
+      "x": 608,
+      "y": 888,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 140,
+      "x": 384,
+      "y": 944,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 141,
+      "x": 440,
+      "y": 944,
+      "region": "bottom",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 142,
+      "x": 496,
+      "y": 944,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 143,
+      "x": 552,
+      "y": 944,
+      "region": "bottom",
+      "kind": "headquarters",
+      "allows_landing": true,
+      "orientation": 0
+    },
+    {
+      "node_id": 144,
+      "x": 608,
+      "y": 944,
+      "region": "bottom",
+      "kind": "station",
+      "allows_landing": true,
+      "orientation": 0
+    }
+  ],
+  "internal_nodes": [
+    {
+      "node_id": 37,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 39,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 53,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 54,
+      "proposed_role": "unexplained_road_only_node",
+      "allows_landing": false
+    },
+    {
+      "node_id": 55,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 56,
+      "proposed_role": "unexplained_road_only_node",
+      "allows_landing": false
+    },
+    {
+      "node_id": 57,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 71,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 73,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 87,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 88,
+      "proposed_role": "unexplained_road_only_node",
+      "allows_landing": false
+    },
+    {
+      "node_id": 89,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 90,
+      "proposed_role": "unexplained_road_only_node",
+      "allows_landing": false
+    },
+    {
+      "node_id": 91,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 105,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    },
+    {
+      "node_id": 107,
+      "proposed_role": "rail_path_support_candidate",
+      "allows_landing": false
+    }
+  ],
+  "proposed_disabled_rail_edges": [
+    [
+      52,
+      53
+    ],
+    [
+      86,
+      87
+    ],
+    [
+      26,
+      37
+    ],
+    [
+      105,
+      116
+    ],
+    [
+      28,
+      39
+    ],
+    [
+      107,
+      118
+    ],
+    [
+      57,
+      58
+    ],
+    [
+      91,
+      92
+    ]
+  ],
+  "rear_rail_correction": {
+    "authorization": "explicit_user_approval_Q59",
+    "road_only_edges": [
+      [
+        0,
+        5
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        140,
+        135
+      ],
+      [
+        144,
+        139
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        98,
+        99
+      ],
+      [
+        46,
+        45
+      ],
+      [
+        114,
+        113
+      ]
+    ],
+    "promoted_road_edges": [
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        135,
+        136
+      ],
+      [
+        136,
+        137
+      ],
+      [
+        137,
+        138
+      ],
+      [
+        138,
+        139
+      ],
+      [
+        31,
+        48
+      ],
+      [
+        48,
+        65
+      ],
+      [
+        65,
+        82
+      ],
+      [
+        82,
+        99
+      ],
+      [
+        45,
+        62
+      ],
+      [
+        62,
+        79
+      ],
+      [
+        79,
+        96
+      ],
+      [
+        96,
+        113
+      ]
+    ]
+  }
+}

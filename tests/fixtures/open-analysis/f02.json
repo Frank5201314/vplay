@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "F02",
+  "name": "吃小丢大：排长诱饵后军长反吃师长",
+  "source": "人工已知身份；在搜索实现前锁定；非JGS解码",
+  "play_profile": "vplay-0.1.1-129-v1",
+  "root_seat": 0,
+  "analysis_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "max_depth": 2,
+  "node_budget": 20000,
+  "rule_scope": "Q58/Q59已批准V-Play实验运动配置；战术见证只使用已确认不同级/炸弹/工兵克雷战果，不采纳未决同级与终局效果",
+  "initial_pieces": [
+    {
+      "node": 5,
+      "seat": 0,
+      "piece": "师长"
+    },
+    {
+      "node": 7,
+      "seat": 1,
+      "piece": "排长"
+    },
+    {
+      "node": 9,
+      "seat": 1,
+      "piece": "军长"
+    },
+    {
+      "node": 132,
+      "seat": 2,
+      "piece": "排长"
+    },
+    {
+      "node": 66,
+      "seat": 3,
+      "piece": "连长"
+    },
+    {
+      "node": 122,
+      "seat": 1,
+      "piece": "团长"
+    }
+  ],
+  "node_coordinates": {
+    "5": [
+      6,
+      1
+    ],
+    "7": [
+      8,
+      1
+    ],
+    "9": [
+      10,
+      1
+    ],
+    "10": [
+      6,
+      2
+    ],
+    "66": [
+      2,
+      8
+    ],
+    "122": [
+      8,
+      12
+    ],
+    "132": [
+      8,
+      14
+    ]
+  },
+  "expected": {
+    "criterion": "avoid_forbidden",
+    "acceptable_actions": [
+      {
+        "seat": 0,
+        "from": 5,
+        "to": 10
+      },
+      {
+        "seat": 0,
+        "from": 5,
+        "to": 11
+      }
+    ],
+    "forbidden_actions": [
+      {
+        "seat": 0,
+        "from": 5,
+        "to": 7
+      }
+    ],
+    "rationale": "师长吃排长+130，军长反吃师长-600，净亏470。安全走法不发生此净亏；可接受集合是全部合法根走法排除诱饵。"
+  },
+  "witnesses": [
+    {
+      "label": "诱饵与真实反吃",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 5,
+          "to": 7,
+          "battle": "attacker_wins",
+          "material_delta": 130
+        },
+        {
+          "seat": 1,
+          "from": 9,
+          "to": 7,
+          "battle": "attacker_wins",
+          "material_delta": -600
+        }
+      ],
+      "total_material_delta": -470
+    },
+    {
+      "label": "安全公路退开",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 5,
+          "to": 10,
+          "battle": null,
+          "material_delta": 0
+        }
+      ],
+      "total_material_delta": 0
+    }
+  ]
+}

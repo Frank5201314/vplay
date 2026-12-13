@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "F07",
+  "name": "避险进入行营",
+  "source": "人工已知身份；在搜索实现前锁定；非JGS解码",
+  "play_profile": "vplay-0.1.1-129-v1",
+  "root_seat": 0,
+  "analysis_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "max_depth": 2,
+  "node_budget": 20000,
+  "rule_scope": "Q58/Q59已批准V-Play实验运动配置；战术见证只使用已确认不同级/炸弹/工兵克雷战果，不采纳未决同级与终局效果",
+  "initial_pieces": [
+    {
+      "node": 16,
+      "seat": 0,
+      "piece": "师长"
+    },
+    {
+      "node": 15,
+      "seat": 1,
+      "piece": "排长"
+    },
+    {
+      "node": 20,
+      "seat": 1,
+      "piece": "军长"
+    },
+    {
+      "node": 132,
+      "seat": 2,
+      "piece": "排长"
+    },
+    {
+      "node": 66,
+      "seat": 3,
+      "piece": "连长"
+    },
+    {
+      "node": 122,
+      "seat": 1,
+      "piece": "团长"
+    }
+  ],
+  "node_coordinates": {
+    "11": [
+      7,
+      2
+    ],
+    "15": [
+      6,
+      3
+    ],
+    "16": [
+      7,
+      3
+    ],
+    "20": [
+      6,
+      4
+    ],
+    "66": [
+      2,
+      8
+    ],
+    "122": [
+      8,
+      12
+    ],
+    "132": [
+      8,
+      14
+    ]
+  },
+  "expected": {
+    "criterion": "prefer_acceptable",
+    "acceptable_actions": [
+      {
+        "seat": 0,
+        "from": 16,
+        "to": 11
+      },
+      {
+        "seat": 0,
+        "from": 16,
+        "to": 17
+      },
+      {
+        "seat": 0,
+        "from": 16,
+        "to": 21
+      }
+    ],
+    "forbidden_actions": [
+      {
+        "seat": 0,
+        "from": 16,
+        "to": 15
+      }
+    ],
+    "rationale": "师长只有三个安静行营走法，均不能被直接吃。贪吃排长后军长沿铁路反吃，净亏470。"
+  },
+  "witnesses": [
+    {
+      "label": "行营保护",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 16,
+          "to": 11,
+          "battle": null,
+          "material_delta": 0
+        }
+      ],
+      "total_material_delta": 0
+    },
+    {
+      "label": "贪吃后被反吃",
+      "actions": [
+        {
+          "seat": 0,
+          "from": 16,
+          "to": 15,
+          "battle": "attacker_wins",
+          "material_delta": 130
+        },
+        {
+          "seat": 1,
+          "from": 20,
+          "to": 15,
+          "battle": "attacker_wins",
+          "material_delta": -600
+        }
+      ],
+      "total_material_delta": -470
+    }
+  ]
+}

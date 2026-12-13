@@ -1,0 +1,143 @@
+<!doctype html><html lang="zh-CN" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="vplay-token" content="__TOKEN__"><title>四国军棋 · V-Play __VERSION__</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23204b3e%22%2F%3E%3Ctext%20x%3D%2220%22%20y%3D%2229%22%20text-anchor%3D%22middle%22%20font-size%3D%2227%22%20fill%3D%22%23f8dfac%22%3E%E6%A3%8B%3C%2Ftext%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="/style.css"><script defer src="/player-board.js"></script><script defer src="/room.js"></script><script defer src="/evaluation.js"></script><script defer src="/app.js"></script><script defer src="/live.js"></script><script defer src="/analysis.js"></script><script defer src="/dark.js"></script></head>
+<body><header><div class="brand"><span class="brandmark">棋</span><div><h1>四国军棋 <small>V-PLAY __VERSION__</small></h1><p>本地棋谱复盘 · 明牌与四暗分析</p></div></div><div class="file-actions"><button id="jgs-import" type="button" class="primary">导入军棋棋谱 .JGS</button><input id="jgs-file" type="file" accept=".jgs" hidden><button id="save">↓ 保存棋局</button><label class="button" id="load-label" for="load">加载 JSON</label><input id="load" type="file" accept=".json,application/json" hidden><button id="help">操作说明</button></div></header>
+<div class="notice"><b id="board-notice-title">实验性棋盘 / 测试模式</b><span id="board-notice-text">109 个非行营棋位（含中央九宫）加 20 个行营，共 129 个可落子点。行动方手动选择，遇到未裁定效果时暂停。</span></div>
+<main><aside class="panel tools">
+<section class="quick-play" aria-labelledby="quick-play-title">
+  <h2 id="quick-play-title">快速对弈</h2>
+  <div class="quick-play-options">
+    <label>本方<select id="quick-seat"></select></label>
+    <label>视图<select id="quick-mode"><option value="dark">四暗</option><option value="open">明牌</option></select></label>
+  </div>
+  <button id="quick-start" class="primary wide" type="button" disabled>快速开局</button>
+  <p class="quick-note">系统随机布置四家。你走一方，其余三方由电脑走，采用本机练习规则。</p>
+</section>
+<section class="replay-branch" aria-label="从棋谱另开一局" id="fork-tools" hidden>
+  <button id="fork-cursor" class="wide" type="button">从当前局面续下</button>
+  <button id="fork-opening" class="wide" type="button">按原布阵重开</button>
+</section>
+<section class="replay-branch" aria-label="原棋谱" id="branch-tools" hidden>
+  <p id="branch-source" class="muted"></p>
+  <button id="restore-replay" class="wide" type="button">返回原棋谱</button>
+</section>
+<div class="section-title"><h2 id="mode-title">① 手工摆棋</h2><span class="pill" id="mode-badge">编辑</span></div><p id="mode-hint" class="muted">选一方和棋种，再点击棋盘放置。已有棋子会被替换。</p><h3 id="seat-title">选择方 / 当前行动方</h3><div class="seats" id="seats"></div><section id="jgs-source" aria-label="本地军棋棋谱" hidden><strong id="jgs-name"></strong><p id="jgs-progress"></p><p id="jgs-stop" hidden></p></section><button id="dark-new" class="wide" type="button" hidden>新摆四暗实战局</button><div id="editor"><button id="dark-setup-toggle" class="wide" type="button">摆四暗实战局</button><label id="dark-setup-side" class="muted" hidden>本方座位<select id="dark-setup-perspective"></select></label><p id="dark-setup-hint" class="muted" hidden></p><h3>棋子面板 <span id="count"></span></h3><div class="palette" id="palette"></div><button id="erase" class="wide">橡皮擦 · 点击移除</button><div class="split"><button id="demo">练习局面</button><button id="clear">清空棋盘</button></div><button id="validate" class="wide">检查完整开局布阵</button><section class="opening-tools" aria-labelledby="opening-title"><h3 id="opening-title">单家布阵模板</h3><div class="split"><button id="opening-import" type="button" aria-describedby="opening-hint" disabled>导入模板</button><button id="opening-export" type="button" aria-describedby="opening-hint" disabled>导出模板</button></div><input id="opening-file" type="file" accept=".json,application/json" hidden><p id="opening-hint" class="muted"></p></section></div><label class="consent"><input id="accept" type="checkbox">我理解并采用本地实验配置</label><button id="show-rules" class="text-button">查看 / 调整实验配置</button><button id="start" class="primary wide">开始操作 →</button><button id="dark-setup-start" class="primary wide" type="button" hidden>开始四暗记录</button><button id="edit" class="wide" hidden>返回编辑（以当前局面新开局）</button><div id="editor-hint" class="hint"><b>人工局面</b><p>允许未摆满，由你指定各子身份。</p></div><details id="live-panel" class="live-panel"><summary>在线棋谱分析</summary><form id="live-form"><label for="live-url">已发布的 V-Play 棋谱源</label><input id="live-url" type="url" placeholder="https://…/live.json" autocomplete="off" spellcheck="false" required><label for="live-interval">同步间隔</label><select id="live-interval"><option value="1000">1 秒</option><option value="2000" selected>2 秒</option><option value="5000">5 秒</option></select><div class="split"><button id="live-start" type="submit">连接</button><button id="live-stop" type="button" disabled>断开</button></div></form><div id="live-status" role="status" aria-live="polite" data-status="idle">未连接</div><div id="live-meta" class="muted" hidden></div><div id="live-view-controls" class="split" hidden><button id="live-pause" type="button">暂停看盘</button><button id="live-resume" type="button" class="primary" hidden>回到最新</button></div><button id="live-retry" class="text-button" type="button" hidden>立即重试</button><label class="live-auto"><input id="live-auto-analysis" type="checkbox" disabled><span id="live-auto-label">新局面自动分析</span></label><p id="live-analysis-hint" class="muted live-hint">支持公开或自己发布的明牌棋谱。</p></details></aside>
+<section class="board-panel"><div class="board-heading"><div><span id="board-status">正在连接本机 Rust…</span> <small id="live-board-stale" class="muted" hidden>同步中断 · 显示上次同步的局面</small></div><div class="zoom-controls" aria-label="棋盘缩放"><button id="zoom-out">−</button><span id="zoom-label">自适应</span><button id="zoom-in">＋</button><button id="zoom-fit">适应窗口</button></div></div>
+<section id="position-evaluation" class="position-evaluation" aria-labelledby="position-title" hidden>
+  <div class="position-heading">
+    <h2 id="position-title">形势分</h2>
+    <strong id="position-result" aria-live="polite" aria-atomic="true">正在计算</strong>
+  </div>
+  <div class="position-axis">
+    <span id="position-team-0"></span>
+    <div id="position-meter" role="meter" aria-valuemin="-2000" aria-valuemax="2000" aria-describedby="position-note"><span></span></div>
+    <span id="position-team-1"></span>
+  </div>
+  <div class="position-meta">
+    <p id="position-note"></p>
+    <details id="position-detail" hidden>
+      <summary>评分明细</summary>
+      <div class="position-detail-body">
+        <p id="position-range" hidden></p>
+        <p id="position-scope" hidden></p>
+        <dl id="position-terms"></dl>
+        <p id="position-signs"></p>
+        <p>总分用于比较当前局面的优势。</p>
+      </div>
+    </details>
+  </div>
+</section>
+<div id="board-viewport"><div id="board" data-zoom="100"></div></div><div class="legend"><span><i class="dot legal-dot"></i>合法目的地</span><span><i class="dot last-dot"></i>上一步起终点</span><span><i class="dot attack-dot"></i>可攻击目标</span><span><i class="dot analysis-dot"></i>分析线路（不落子）</span><span><i class="dot suggestion-dot"></i>引擎首选着法（不落子）</span><span>细线公路 · 蓝轨铁路 · 圆圈行营</span></div><div id="message" role="status" aria-live="polite">正在加载…</div></section>
+<aside class="panel history-panel">
+<section id="analysis-mode" aria-labelledby="analysis-mode-title" hidden>
+  <h2 id="analysis-mode-title">分析视图</h2>
+  <div class="analysis-view-controls">
+    <button id="view-open" type="button" aria-pressed="true">明牌</button>
+    <button id="view-dark" type="button" aria-pressed="false">四暗</button>
+  </div>
+</section>
+<section id="dark-panel" aria-labelledby="dark-title" hidden>
+  <div class="section-title"><h2 id="dark-title">四暗分析</h2><span id="dark-perspective" class="pill analysis-badge"></span></div>
+  <p id="dark-hint" class="dark-hint">左侧可切换本方座位。点棋盘上的敌方暗子，可标记确切身份或「曾吃掉师长并存活」。棋谱中能确认的吃子战果也会自动参与判断。</p>
+  <button id="dark-record" class="wide" type="button" aria-pressed="false" hidden>录入实战走子</button>
+  <details id="dark-marks" hidden><summary id="dark-marks-summary">本方标记</summary><ul id="dark-mark-list"></ul></details>
+  <label class="dark-reply-label">反击范围<select id="dark-reply"><option value="">只分析本手</option></select></label>
+  <button id="dark-start" class="primary wide" type="button">分析当前暗局</button>
+  <p id="dark-status" role="status" aria-live="polite" data-status="idle">尚未分析</p>
+  <div id="dark-results"></div>
+  <details id="dark-other" hidden><summary id="dark-other-summary">其他候选</summary><div id="dark-other-results"></div></details>
+</section>
+<section id="analysis-panel" aria-labelledby="analysis-title">
+<div class="section-title"><h2 id="analysis-title">引擎分析</h2><span class="pill analysis-badge">全明 · 限深</span></div>
+<p class="analysis-disclaimer">启发式局面分包含战术压制与中央控制，供同次分析比较候选。建议只读。</p>
+<details class="analysis-fixtures"><summary>示例局面与战术题</summary><select id="analysis-fixture" aria-label="固定测试局面"><option value="">正在读取人工固定局面…</option></select><p id="analysis-fixture-hint" class="muted">固定题目不来自 JGS。</p><div class="split"><button id="analysis-fixture-load">载入局面</button><button id="analysis-fixture-order">明确采用题目顺序</button></div></details>
+<label class="analysis-option" title="适用于普通本地明牌局面与复盘。固定局面、实验配置、本机练习和在线棋谱沿用原有设置。"><input id="analysis-standard-rules" type="checkbox" checked>按标准规则推演（5 秒）</label>
+<label id="analysis-order-label" class="analysis-label">四方行动顺序 <small>手动分析从左侧所选行动方开始，逐手和在线分析按实际行动方轮转。</small></label>
+<div id="analysis-order-controls" class="analysis-order"><label>第1步<select id="analysis-order-0" aria-label="分析顺序第1位"><option value="">—</option></select></label><label>第2步<select id="analysis-order-1" aria-label="分析顺序第2位"><option value="">—</option></select></label><label>第3步<select id="analysis-order-2" aria-label="分析顺序第3位"><option value="">—</option></select></label><label>第4步<select id="analysis-order-3" aria-label="分析顺序第4位"><option value="">—</option></select></label></div><p class="analysis-order-hint" id="analysis-live-order" hidden></p>
+<div class="analysis-parameters"><label>目标深度<select id="analysis-depth"><option value="1">1 层</option><option value="2">2 层</option><option value="3">3 层</option><option value="4" selected>4 层</option><option value="5">5 层</option><option value="6">6 层</option><option value="7">7 层</option><option value="8">8 层</option><option value="9">9 层</option><option value="10">10 层</option></select></label><label id="analysis-budget-field">节点预算<input id="analysis-budget" type="number" min="1000" max="5000000" step="1000" value="20000"></label></div>
+<div class="analysis-search-options">
+  <button id="analysis-deep-preset" class="text-button" type="button">设置 10 层深算</button>
+  <label class="analysis-option" title="同级战果采用当前棋局设置；司令阵亡亮旗须已明确选择"><input id="analysis-configured-contacts" type="checkbox">按棋局实验配置推演同级和亮旗</label>
+  <label id="analysis-commander-policy-field" class="analysis-contact-policy" title="这里选择本地试算采用的亮旗处理" hidden>司令阵亡
+    <select id="analysis-commander-policy"><option value="">沿用棋局记录</option><option value="true">按亮旗推演</option><option value="false">按不亮旗推演</option></select>
+  </label>
+  <label id="analysis-replay-auto" class="analysis-option" hidden><input id="analysis-replay-auto-toggle" type="checkbox">逐手分析<span class="analysis-option-note">随复盘步数分析棋谱下一手</span></label>
+</div>
+<div class="split analysis-actions"><button id="analysis-start" class="primary">分析当前局面</button><button id="analysis-stop" disabled>停止</button></div>
+<div class="analysis-review-actions"><button id="analysis-review-whole">整局讲评</button><button id="analysis-review-cancel" hidden>取消讲评</button></div><p id="analysis-review-progress" class="analysis-review-progress" hidden></p>
+<div id="analysis-status" role="status" aria-live="polite" data-status="idle">尚未分析</div>
+<dl id="analysis-stats"><div><dt>实际完成深度</dt><dd id="analysis-depth-done">—</dd></div><div><dt>正在尝试</dt><dd id="analysis-depth-working">—</dd></div><div><dt>实际搜索节点</dt><dd id="analysis-nodes">—</dd></div><div><dt>计算耗时</dt><dd id="analysis-elapsed">—</dd></div></dl>
+<p id="analysis-coverage" class="muted">同一完整深度完成后，才显示可比较的候选。</p>
+<p id="analysis-baseline" class="analysis-baseline"></p>
+<p id="analysis-stop-reason" class="analysis-stop-reason"></p>
+<section id="analysis-replay" class="analysis-message" aria-label="棋谱下一手对照" hidden><strong id="analysis-replay-move"></strong><div id="analysis-replay-result" aria-live="polite"></div><button type="button" id="analysis-replay-seat" class="text-button" hidden>选择棋谱行动方</button><button type="button" id="analysis-replay-route" class="text-button" hidden>高亮棋谱着法</button></section>
+<details id="analysis-review" class="analysis-review"><summary>本局错手清单 <span id="analysis-review-count" class="pill">0</span></summary><div id="analysis-review-list"></div><button type="button" id="analysis-review-clear" class="text-button" hidden>清空清单</button></details>
+<div id="analysis-candidates">
+  <section id="analysis-best" class="analysis-variation-group" aria-label="当前最佳走法"><p class="analysis-empty">尚无可推荐走法。</p></section>
+  <section id="analysis-alternatives" class="analysis-variation-group" aria-label="备选变招" hidden></section>
+</div>
+<details id="analysis-other-details" hidden><summary>其他候选计算明细 / 反吃风险 <span id="analysis-other-count">0</span></summary><p class="muted">以下是 Rust 同深度实际算过但未入前三的候选。点击仅高亮，展开可检查被反吃的线路。</p><div id="analysis-other-candidates"></div></details>
+<details id="analysis-blocked-details" hidden><summary>未评分的规则分支</summary><ul id="analysis-blocked"></ul></details>
+<div id="analysis-message" class="analysis-message" role="status" aria-live="polite">先开始对弈、导入棋谱或摆局。</div>
+<details class="analysis-evidence"><summary>真实计算计数与导出</summary><p id="analysis-extra-stats">等待 Rust 返回真实计数。</p><div class="split"><button id="analysis-copy" disabled>复制 JSON</button><button id="analysis-export" disabled>导出分析</button></div><p>保存为独立分析记录，不覆盖棋局、JGS 或人工证据。</p></details>
+</section>
+<details id="play-history" open><summary>操作与复盘 <span id="step" class="pill">0 / 0</span></summary><div id="computer-controls" hidden>
+  <p id="computer-status" role="status" aria-live="polite"></p>
+  <button id="computer-pause" class="wide" type="button">暂停电脑</button>
+</div>
+<details id="variation-tree" open hidden>
+  <summary>变例树</summary>
+  <ul id="variation-list" aria-label="复盘变例"></ul>
+  <p id="variation-save-hint" class="muted" hidden>有尚未结束的四暗练习，请完成该对局后保存变例树。</p>
+</details>
+<div class="split"><button id="undo">↶ 撤销</button><button id="redo">↷ 重做</button></div><div class="replay-controls"><button id="first" aria-keyshortcuts="Home" title="回到初始">|‹</button><button id="prev" aria-keyshortcuts="ArrowLeft" title="上一步">‹</button><button id="next" aria-keyshortcuts="ArrowRight" title="下一步">›</button><button id="last" aria-keyshortcuts="End" title="到最后">›|</button></div><input id="timeline" aria-label="复盘步数" type="range" min="0" max="0" value="0"><button id="reset" class="wide">重新开局（恢复初始，清空历史）</button><p class="muted" id="history-hint">开始操作后，每步由 Rust 校验并记录。</p><ol id="history"></ol><div id="effect" class="effect">点击棋子查看合法目的地。</div></details><details id="rules"><summary>实验配置与功能边界</summary><p>以下均为本地实验选择，不能据此定稿 QQ 规则。修改后须以当前局面重新开始。</p><label>同级相遇<select id="equal"><option value="true">双方同尽（实验）</option><option value="false">防守方保留（实验）</option></select></label><label>连续经过多段弧线<select id="arcs"><option value="false">仅一次弧线（实验子集）</option><option value="true">允许多段（未证实）</option></select></label><label>司令阵亡后亮旗<select id="commander"><option value="null">未裁定，遇到停止</option><option value="true">记录亮旗标记（实验）</option><option value="false">不亮旗（实验）</option></select></label><label>吃军旗前提<select id="flag"><option value="null">未裁定，遇到停止</option><option value="false">不要求清雷（实验）</option><option value="true">须清空该方雷（实验）</option></select></label><label>军旗失去后的棋子<select id="defeated"><option value="null">未裁定，遇到停止</option><option value="true">保留、不穿越、不吃（实验）</option><option value="false">清场（实验）</option></select></label><p>固定实验策略：<span id="allies"></span>各为一队，禁止吃队友；所有棋子阻挡铁路；只在终点吃子；单条弧线视为连续线路。缺少实现的相反策略不猜测。</p><p>无自动回合、计时、无棋可走判负、70步判和、计分或队伍终局判断。此处是明棋测试棋盘，不是完整 QQ 对局。</p><details id="debug"><summary>技术与来源信息</summary><p>中央 3×3 共 9 个公共棋位，每方有 25 个非行营棋位和 5 个行营。棋盘数据另记录 16 个无落子资格的内部节点。</p><pre id="rules-json"></pre></details></details></aside></main>
+<dialog id="help-dialog"><h2>对弈、复盘与分析</h2><p>选本方和明暗视图，点「快速开局」。四家布阵完成后，其他三方由电脑走。右侧可暂停电脑、悔一回合，也可以逐手复盘。</p><p>导入棋谱或跳到历史位置，点「从当前局面续下」或「按原布阵重开」，就能在新局里接着走。点「返回原棋谱」可回到原来的手数。</p><p>点「导入军棋棋谱 .JGS」，可回看支持的本地军棋棋谱。在四暗视图选择自己的座位，点对手暗子记录已知信息，再点「分析当前暗局」。点「明牌」可以公开棋谱记录的子力。</p><p>手头没有棋谱时，先选本方座位，再点「摆四暗实战局」。本方按棋种摆放，其他方只需摆出暗子。开始后可以录入各方走子及你观察到的战果。</p><p>1. 选择座位与棋种，点击棋盘摆棋。也可载入练习局面。选择一方后，可以导入该方的布阵模板，或将该方完整的合法布阵导出为 JSON。</p><p>2. 展开「实验配置」，阅读并勾选接受，点击「开始操作」。选择当前行动方，点击棋子，再点击绿色目的地。</p><p>3. 保存为本地 JSON。撤销、重做和复盘共用一条历史；← 和 → 逐步复盘，Home 和 End 跳至首尾。在历史中走新棋前会确认是否替换后续历史。</p><p>4. 在右侧选择四方循环顺序，再点「分析当前局面」。可用「设置 10 层深算」提高目标，按实际完成深度阅读最佳走法。复盘时勾选「逐手分析」会随棋谱切换行动方。在「推演预览」里可逐步走完最佳走法或切换变招。</p><p>未裁定的军旗和司令效果可保持未决，触及时程序会暂停。棋局保存在本机文件，关闭程序前请保存。</p><button id="close-help" class="primary">知道了</button></dialog>
+<dialog id="dark-mark-dialog" aria-labelledby="dark-mark-title">
+  <form id="dark-mark-form">
+    <div class="analysis-preview-heading"><h2 id="dark-mark-title">标记对手暗子</h2><button id="dark-mark-close" type="button">关闭</button></div>
+    <p id="dark-mark-context" class="muted"></p>
+    <p id="dark-mark-inference" class="muted" hidden></p>
+    <label>已知信息<select id="dark-mark-kind"><option value="beat">曾吃掉并存活</option><option value="exact">确定身份</option></select></label>
+    <label><span id="dark-mark-piece-label">被吃掉的棋子</span><select id="dark-mark-piece"></select></label>
+    <p id="dark-mark-help" class="muted"></p>
+    <p id="dark-mark-error" role="alert" hidden></p>
+    <div class="split"><button id="dark-mark-clear" type="button">清除标记</button><button id="dark-mark-submit" type="submit" class="primary">应用到分析</button></div>
+  </form>
+</dialog>
+<dialog id="dark-battle-dialog" aria-labelledby="dark-battle-title">
+  <div class="analysis-preview-heading"><h2 id="dark-battle-title">记录本步战果</h2><button id="dark-battle-close" type="button">关闭</button></div>
+  <p id="dark-battle-context" class="muted"></p>
+  <div class="dark-battle-options"><button type="button" data-dark-battle="attacker_wins">攻方胜</button><button type="button" data-dark-battle="defender_wins">守方胜</button><button type="button" data-dark-battle="both_die">双方同尽</button></div>
+  <p id="dark-battle-error" role="alert" hidden></p>
+</dialog>
+<dialog id="analysis-preview-dialog" aria-labelledby="analysis-preview-title">
+  <div class="analysis-preview-heading"><h2 id="analysis-preview-title">推演预览</h2><button id="analysis-preview-close" type="button">关闭</button></div>
+  <p id="analysis-preview-summary" class="muted"></p>
+  <label id="analysis-preview-branch-label" hidden>走法<select id="analysis-preview-branch" aria-label="切换最佳走法或变招"></select></label>
+  <div id="analysis-preview-board" inert></div>
+  <p id="analysis-preview-status" role="status" aria-live="polite"></p>
+  <div id="analysis-preview-controls" hidden>
+    <button id="analysis-preview-prev" type="button">上一步</button>
+    <input id="analysis-preview-slider" type="range" min="0" max="0" value="0" aria-label="推演步数">
+    <button id="analysis-preview-next" type="button">下一步</button>
+  </div>
+</dialog>
+<footer>本机服务 127.0.0.1 · 公开棋谱跟随 · 明牌与四暗分析 · 本地 JGS 复盘 · 与 V-Evidence 独立</footer></body></html>

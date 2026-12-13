@@ -1,0 +1,26 @@
+{
+  "id": "D10",
+  "play_profile": "vplay-0.1.1-129-v1",
+  "name": "后排残局：六种首着与十层推演",
+  "source": "在V-Play棋盘v3上录入的明牌残局",
+  "root_seat": 0,
+  "analysis_order": [0, 1, 2, 3],
+  "max_depth": 10,
+  "node_budget": 100000,
+  "initial_pieces": [
+    {"node": 1, "seat": 1, "piece": "军旗"},
+    {"node": 2, "seat": 1, "piece": "营长"},
+    {"node": 3, "seat": 1, "piece": "地雷"},
+    {"node": 45, "seat": 0, "piece": "地雷"},
+    {"node": 47, "seat": 2, "piece": "军旗"},
+    {"node": 63, "seat": 0, "piece": "军旗"},
+    {"node": 64, "seat": 2, "piece": "排长"},
+    {"node": 79, "seat": 0, "piece": "连长"},
+    {"node": 81, "seat": 2, "piece": "地雷"},
+    {"node": 97, "seat": 0, "piece": "地雷"},
+    {"node": 113, "seat": 0, "piece": "地雷"},
+    {"node": 141, "seat": 3, "piece": "军旗"},
+    {"node": 142, "seat": 3, "piece": "团长"},
+    {"node": 143, "seat": 3, "piece": "地雷"}
+  ]
+}

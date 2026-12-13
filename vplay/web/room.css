@@ -1,0 +1,30 @@
+.net-room-shell{color:#293e39;padding:0;border:1px solid #cbd8ce;border-radius:12px;background:#f7faf4;width:min(1130px,calc(100% - 24px));max-width:none;max-height:calc(100dvh - 20px);overflow:auto;box-shadow:0 18px 55px #25483c26}
+body[data-vplay-room="remote"] .net-room-shell{margin:12px auto;min-height:calc(100dvh - 24px)}
+.net-room-shell::backdrop{background:#1e302c67}
+.net-room-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;height:auto;padding:12px 16px}
+.net-room-heading h2{font-size:17px}
+.net-room-content{padding:12px 16px}
+.net-room-alert{margin:0 0 12px;padding:8px 10px;background:#e5efe7;border-radius:6px;color:#32594b;overflow-wrap:anywhere}
+.net-room-alert[data-error="true"]{background:#faeee5;color:#914b26}
+.net-room-entry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.net-room-entry form,.net-room-info,.net-room-invites{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}
+.net-room-shell label{display:block;font-size:12px;margin:7px 0}
+.net-room-shell input:not([type="checkbox"]),.net-room-shell select{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:5px;background:#fff;color:inherit;font:inherit}
+.net-room-shell .net-room-consent input{vertical-align:middle;margin-left:0}
+.net-room-invites{margin-bottom:10px}
+.net-room-invites h3{margin:0 0 5px}
+.net-room-invites label{display:grid;grid-template-columns:12em minmax(0,1fr);gap:8px;align-items:center}
+.net-room-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,285px);gap:12px;align-items:start}
+.net-room-board{width:min(100%,calc(100dvh - 170px));min-width:0;margin:0 auto;aspect-ratio:1}
+.net-room-info h3{margin-top:12px}
+.net-room-info p{margin:6px 0}
+.net-room-inline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:7px 0}
+.net-room-inline > label{margin:0;flex:1;min-width:4em}
+.net-room-shell output{display:block;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.net-room-evaluation{padding:7px 9px;background:#e5efe7;border-radius:6px;font-weight:600}
+.net-room-candidates{padding:0;margin:7px 0;list-style:none}
+.net-room-candidates li{margin:4px 0}
+.net-room-candidates button{text-align:left;width:100%}
+.net-room-clock{font-variant-numeric:tabular-nums}
+@media(max-width:700px){.net-room-entry,.net-room-layout{grid-template-columns:1fr}.net-room-board{width:100%}.net-room-invites label{grid-template-columns:1fr}}
+.net-room-shell [hidden]{display:none!important}

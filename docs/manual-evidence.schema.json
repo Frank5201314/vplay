@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V-Evidence independent manual observations, not game events",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "document_type", "source_sample", "sample_sha256", "working_mapping", "notes"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "document_type": {"const": "manual_evidence"},
+    "source_sample": {"const": "replay2.jgs"},
+    "sample_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "working_mapping": {
+      "type": "object", "additionalProperties": false, "required": ["rotation", "mirrors_RTLB"],
+      "properties": {
+        "rotation": {"type": "integer", "minimum": 0, "maximum": 3},
+        "mirrors_RTLB": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "boolean"}}
+      }
+    },
+    "notes": {"type": "array", "maxItems": 1000, "items": {"$ref": "#/$defs/note"}}
+  },
+  "$defs": {
+    "text": {"type": ["string", "null"], "maxLength": 10000},
+    "note": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "origin", "review_status", "anchor", "fields"],
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "origin": {"const": "user_reported"},
+        "review_status": {"const": "pending_review"},
+        "anchor": {
+          "type": "object", "additionalProperties": false,
+          "required": ["record_index", "offset", "raw_hex", "source_token", "target_token"],
+          "properties": {
+            "record_index": {"type": "integer", "minimum": 0},
+            "offset": {"type": "integer", "minimum": 0},
+            "raw_hex": {"type": "string", "pattern": "^[0-9a-f]{20}$"},
+            "source_token": {"type": "integer", "minimum": 0, "maximum": 119},
+            "target_token": {"type": ["integer", "null"], "minimum": 0, "maximum": 119}
+          }
+        },
+        "fields": {
+          "type": "object", "additionalProperties": false,
+          "required": ["observer", "observed_at", "source", "attacker_identity", "defender_identity", "outcome", "note"],
+          "properties": {
+            "observer": {"$ref": "#/$defs/text"},
+            "observed_at": {"$ref": "#/$defs/text"},
+            "source": {"$ref": "#/$defs/text"},
+            "attacker_identity": {"$ref": "#/$defs/text"},
+            "defender_identity": {"$ref": "#/$defs/text"},
+            "outcome": {"enum": [null, "move", "att", "def", "both"]},
+            "note": {"$ref": "#/$defs/text"}
+          },
+          "anyOf": [
+            {"properties": {"attacker_identity": {"type": "string", "minLength": 1}}},
+            {"properties": {"defender_identity": {"type": "string", "minLength": 1}}},
+            {"properties": {"outcome": {"type": "string"}}},
+            {"properties": {"note": {"type": "string", "minLength": 1}}}
+          ]
+        }
+      }
+    }
+  }
+}
