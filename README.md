@@ -4,6 +4,8 @@
 
 Rust 引擎加 WebView2 桌面窗口，本地复盘和分析可以离线使用。到 [Releases](../../releases) 下载 `VPlay-0.2.3-windows.zip`。
 
+![V-Play 界面：明牌对局与引擎分析](docs/screenshot.png)
+
 > 个人项目，已停止开发，不再更新。程序包在 Releases，源码在本仓库，采用 MIT 许可证，欢迎在此基础上继续。
 
 ## 关于这个项目
